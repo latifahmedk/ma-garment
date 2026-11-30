@@ -37,7 +37,7 @@ window.SITE_CONFIG = {
       country: "India",
       countryCode: "IN",
     },
-    visitingHours: "Monday to Saturday: 9:30 AM – 7:30 PM (Wholesalers & shop owners by appointment)",
+    visitingHours: "Monday to Saturday: 11:00 AM – 8:00 PM (Wholesalers & shop owners by appointment)",
     dispatchHubs: "Direct daily dispatch to Dadar, Crawford Market, Bhiwandi, Ulhasnagar, and Pan-India transport carriers",
   },
 };
