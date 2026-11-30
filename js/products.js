@@ -33,7 +33,7 @@
    */
   function getStandardSizes(sizes) {
     if (Array.isArray(sizes) && sizes.length > 0) return sizes;
-    return ["M", "L", "XL"];
+    return ["M", "L", "XL", "XXL"];
   }
 
   /**

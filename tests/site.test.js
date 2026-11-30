@@ -171,6 +171,7 @@ describe('2. Product Data & Wholesale Catalogue Tests', () => {
     for (const prod of products) {
       assert.ok(prod.fabric, `${prod.name} has fabric spec`);
       assert.ok(prod.sizes, `${prod.name} has sizes spec`);
+      assert.deepStrictEqual(Array.from(prod.sizes), ["M", "L", "XL", "XXL"], `${prod.name} must have 4 standard sizes [M, L, XL, XXL]`);
       assert.ok(prod.moq, `${prod.name} has moq spec`);
       assert.ok(prod.specifications, `${prod.name} has specifications object`);
     }

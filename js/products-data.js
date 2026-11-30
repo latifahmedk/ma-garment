@@ -130,7 +130,7 @@ window.PRODUCTS_DATA = [
         },
       },
     ],
-    sizes: ["M", "L", "XL"],
+    sizes: ["M", "L", "XL", "XXL"],
     moq: "100 Pieces (Standard Wholesale Pack - Assorted Sizes)",
     packaging:
       "Individual transparent polybag, 12 pcs inner bundle, 120 pcs master corrugated carton",
@@ -198,7 +198,7 @@ window.PRODUCTS_DATA = [
         },
       },
     ],
-    sizes: ["M", "L", "XL"],
+    sizes: ["M", "L", "XL", "XXL"],
     moq: "100 Pieces (Standard Wholesale Pack - Assorted Sizes)",
     packaging:
       "Individual transparent polybag, 12 pcs inner bundle, 120 pcs master corrugated carton",
@@ -301,7 +301,7 @@ window.PRODUCTS_DATA = [
         },
       },
     ],
-    sizes: ["M", "L", "XL"],
+    sizes: ["M", "L", "XL", "XXL"],
     moq: "100 Pieces (Standard Wholesale Pack - Assorted Sizes)",
     packaging:
       "Individual transparent polybag, 12 pcs inner bundle, 120 pcs master corrugated carton",
@@ -408,7 +408,7 @@ window.PRODUCTS_DATA = [
         },
       },
     ],
-    sizes: ["M", "L", "XL"],
+    sizes: ["M", "L", "XL", "XXL"],
     moq: "100 Pieces (Standard Wholesale Pack - Assorted Sizes)",
     packaging:
       "Individual transparent polybag, 12 pcs inner bundle, 120 pcs master corrugated carton",
@@ -510,7 +510,7 @@ window.PRODUCTS_DATA = [
         },
       },
     ],
-    sizes: ["M", "L", "XL"],
+    sizes: ["M", "L", "XL", "XXL"],
     moq: "100 Pieces (Standard Wholesale Pack - Assorted Sizes)",
     packaging:
       "Individual transparent polybag, 12 pcs inner bundle, 120 pcs master corrugated carton",
