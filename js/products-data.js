@@ -28,8 +28,8 @@ window.SITE_CONFIG = {
     whatsappDisplay: "+91 93261 74220",
     email: "magarments968@gmail.com",
     address: {
-      street: "Kela Bakhar Road near Bandra Railway Road Laxmi Baug",
-      landmark: "Near Bandra Railway Road",
+      street: "Laxmi Buag. Kelabakhar",
+      landmark: "Near Sion station",
       locality: "Sion",
       city: "Mumbai",
       state: "Maharashtra",

@@ -142,7 +142,7 @@ Upload all files in the root folder directly to your web server's `public_html` 
 ---
 
 ## 📞 Factory Contact Information
-- **Factory Address**: Kela Bakhar Road near Bandra Railway Road Laxmi Baug, Sion Mumbai, Maharashtra 400017 India
+- **Factory Address**: Laxmi Buag. Kelabakhar, Near Sion station, Sion, Mumbai, Maharashtra 400017, India
 - **Phone / WhatsApp**: [+91 93261 74220](https://wa.me/919326174220)
 - **Email**: [magarments968@gmail.com](mailto:magarments968@gmail.com)
 - **Visiting Hours**: Monday – Saturday: 9:30 AM – 7:30 PM (Wholesalers & shop owners by appointment)
