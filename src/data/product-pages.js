@@ -33,8 +33,8 @@ module.exports = [
         text: '4-thread overlock seams, double-needle hems, heavy-gauge elastic waistbands, zippered pockets, and bar-tacked stress points built for active daily use.'
       },
       {
-        title: 'Wholesale Cartons & Custom Branding',
-        text: 'Ready assortment packs (standard existing pack MOQ: 100 pcs) plus custom colour, size ratio, and logo customisation enquiries.'
+        title: 'Wholesale Cartons & Custom Specs',
+        text: 'Ready assortment packs (standard existing pack MOQ: 100 pcs) plus requirement-based fabric, colour, and M–XXL size ratio enquiries.'
       }
     ],
     sections: [
@@ -70,8 +70,8 @@ module.exports = [
         a: 'All five styles are manufactured across four standard sizes: M, L, XL, and XXL.'
       },
       {
-        q: 'Can I request custom branding or logo placement on track pants?',
-        a: 'Yes. Custom logo and crest branding requirements can be discussed with our Sion production desk based on your order specifications and quantity.'
+        q: 'Can I request custom garment specifications or size ratios on bulk track pants?',
+        a: 'Yes. Custom fabric, colour, stitching, design, and M–XXL size ratio requirements can be discussed with our Sion production desk based on factory feasibility.'
       }
     ]
   },
@@ -126,7 +126,7 @@ module.exports = [
       { label: 'Gym Track Pants', href: '/gym-track-pants' },
       { label: 'Sports Shorts Manufacturer', href: '/sports-shorts-manufacturer' },
       { label: 'Wholesale Sportswear', href: '/wholesale-sportswear' },
-      { label: 'Custom Logo Garments', href: '/custom-logo-garments' },
+      { label: 'Bulk Garment Manufacturer', href: '/bulk-garment-manufacturer' },
       { label: 'Quality Control Standards', href: '/quality-control' }
     ],
     faqs: [
@@ -174,8 +174,8 @@ module.exports = [
         text: 'Orders benefit from our factory\'s 4-thread overlock machines, double-needle hemming, bar-tack pocket reinforcement, and piece-by-piece QC.'
       },
       {
-        title: 'Custom Logo & Branding Enquiries',
-        text: 'Wholesale buyers, gyms, and sportswear brands can discuss logo placement and custom labelling alongside bulk shorts production.'
+        title: 'Bulk Garment Requirement Review',
+        text: 'Wholesale buyers, gyms, and sportswear retailers can discuss cut, fabric feel, colour selection, and M–XXL sizing requirements for bulk shorts production.'
       }
     ],
     sections: [
@@ -190,14 +190,14 @@ module.exports = [
     relatedLinks: [
       { label: 'Wholesale Sportswear', href: '/wholesale-sportswear' },
       { label: 'Custom Garment Manufacturer', href: '/custom-garment-manufacturer' },
-      { label: 'Custom Logo Garments', href: '/custom-logo-garments' },
+      { label: 'Bulk Garment Manufacturer', href: '/bulk-garment-manufacturer' },
       { label: 'Sports Pants Manufacturer', href: '/sports-pants-manufacturer' },
       { label: 'Request Bulk Quote', href: '/contact?product=Sports%20Shorts' }
     ],
     faqs: [
       {
         q: 'Can I place wholesale or custom orders for men\'s sports shorts at MA Garments?',
-        a: 'Yes. Share your target design, quantity, fabric preference, size breakdown (M, L, XL, XXL), and branding requirements with our Sion desk to receive production feasibility and quotation terms.'
+        a: 'Yes. Share your target design, quantity, fabric preference, colour choices, and size breakdown (M, L, XL, XXL) with our Sion desk to receive production feasibility and quotation terms.'
       },
       {
         q: 'Does MA Garments inspect fabrics and stitches before dispatch?',
@@ -340,17 +340,17 @@ module.exports = [
     breadcrumbName: 'Custom Track Pants',
     title: 'Custom Track Pants Manufacturer in India | Made to Spec – MA Garments',
     description:
-      'Custom track pants manufacturing from Sion, Mumbai. Discuss fabric GSM, colors, M-XXL size ratios, and custom logo branding for your sportswear or retail brand.',
-    badge: 'Custom Manufacturing • Sion, Mumbai',
-    h1: 'Custom Track Pants Manufacturer – Tailored Bulk Production in Mumbai',
+      'Custom track pants manufacturing from Sion, Mumbai. Discuss fabric GSM, colors, cut details, and M-XXL size ratios for wholesale and bulk orders.',
+    badge: 'Custom Garment Manufacturing • Sion, Mumbai',
+    h1: 'Custom Track Pants Manufacturer – Specification-Led Bulk Production in Mumbai',
     intro:
-      'Need custom colour combinations, tailored size breakdowns across M, L, XL, XXL, or custom brand logo placement on track pants? MA Garments collaborates with sportswear brands and bulk buyers to produce garments aligned with agreed requirements.',
+      'Need specific colour combinations, tailored size breakdowns across M, L, XL, XXL, or custom pocket and hem styling on track pants? MA Garments collaborates with wholesalers, retailers, and bulk buyers to manufacture track pants aligned with agreed garment specifications.',
     heroImage: 'images/factory/fabric-cutting.jpg',
     heroAlt: 'Master cutting table for custom track pants orders at MA Garments Mumbai',
     heroWidth: 1264,
     heroHeight: 848,
     productIds: ['prod-001', 'prod-004', 'prod-005'],
-    contactProduct: 'Custom Garment Manufacturing',
+    contactProduct: 'Custom Requirement Garment Order',
     topic: 'Custom Track Pants Manufacturing',
     highlightsTitle: 'What Can Be Customised With Our Sion Production Team',
     highlights: [
@@ -363,25 +363,25 @@ module.exports = [
         text: 'Discuss tailored proportions across M, L, XL, and XXL suited to your specific regional customer demand.'
       },
       {
-        title: 'Logo & Branding Integration',
-        text: 'Incorporate your brand crest, emblem, or logo placement according to agreed branding specifications and quantity terms.'
+        title: 'Fabric & Colourway Selection',
+        text: 'Select from supported 4-Way stretch, Dyson, NS parachute, or ribbed poly-lycra fabrics and mutually agreed colour palettes.'
       },
       {
         title: 'Feasibility-First Transparent Process',
-        text: 'We confirm fabric availability, quantity requirements, and realistic timelines upfront before taking an order onto our floor.'
+        text: 'We confirm fabric availability, quantity requirements, and realistic workshop timelines upfront before cutting begins.'
       }
     ],
     sections: [
       {
         heading: 'From Idea to Cut Bundle: Our Custom Collaboration Flow',
         body: [
-          'Every custom order goes through specification review first: product style, colour/fabric preference, logo needs, and order volume are aligned clearly before sampling or bulk cutting starts.'
+          'Every specification-based order goes through feasibility review first: garment style, pocket/hem design, colour/fabric preference, and M–XXL order volume are aligned clearly before bulk cutting starts.'
         ]
       }
     ],
     relatedLinks: [
       { label: 'Custom Garment Manufacturer', href: '/custom-garment-manufacturer' },
-      { label: 'Custom Logo Garments', href: '/custom-logo-garments' },
+      { label: 'Bulk Garment Manufacturer', href: '/bulk-garment-manufacturer' },
       { label: 'Garment Customisation Guide', href: '/garment-customisation-guide' },
       { label: 'Garment Manufacturing Process', href: '/garment-manufacturing-process' },
       { label: 'Discuss Custom Order', href: '/contact?topic=Custom%20Track%20Pants' }
@@ -389,7 +389,7 @@ module.exports = [
     faqs: [
       {
         q: 'How do I start a custom track pants manufacturing enquiry?',
-        a: 'Share a reference photo or sample along with your preferred fabric feel, target colours, size assortment (M, L, XL, XXL), logo requirements, and estimated piece count via WhatsApp or our contact form.'
+        a: 'Share a reference photo or sample along with your preferred fabric feel, target colours, size assortment (M, L, XL, XXL), and estimated piece count via WhatsApp or our contact form.'
       },
       {
         q: 'Are custom ratio orders accepted across all sizes?',
@@ -446,7 +446,7 @@ module.exports = [
     relatedLinks: [
       { label: 'Sports Pants Manufacturer', href: '/sports-pants-manufacturer' },
       { label: 'Track Pants Manufacturer', href: '/track-pants-manufacturer' },
-      { label: 'Custom Logo Garments', href: '/custom-logo-garments' },
+      { label: 'Bulk Garment Manufacturer', href: '/bulk-garment-manufacturer' },
       { label: 'Quality Control Standards', href: '/quality-control' },
       { label: 'View All Catalogue Specs', href: '/products' }
     ],

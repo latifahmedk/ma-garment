@@ -286,13 +286,26 @@ describe('5. Pan-India SEO Expansion Integrity (Titles, Canonicals, Schemas, Lin
   const htmlFiles = fs.readdirSync(process.cwd()).filter((f) => f.endsWith('.html'));
 
   it('Sitemap references all root HTML pages using canonical https://www.magarments.in clean URLs', () => {
-    assert.ok(sitemapLocs.length >= 24, `Expected >= 24 URLs in sitemap, got ${sitemapLocs.length}`);
+    assert.ok(sitemapLocs.length >= 31, `Expected >= 31 URLs in sitemap, got ${sitemapLocs.length}`);
+    assert.ok(!fs.existsSync('custom-logo-garments.html'), 'custom-logo-garments.html must be removed');
     for (const loc of sitemapLocs) {
       assert.ok(loc.startsWith('https://www.magarments.in/'), `Non-canonical loc: ${loc}`);
       assert.ok(!loc.endsWith('.html'), `Clean URL required in sitemap: ${loc}`);
       const slug = loc.replace('https://www.magarments.in', '');
       const expectedFile = slug === '/' ? 'index.html' : `${slug.slice(1)}.html`;
       assert.ok(fs.existsSync(expectedFile), `Sitemap target missing on disk: ${expectedFile}`);
+    }
+  });
+
+  it('Website excludes unsupported logo printing, embroidery, and custom branding service claims', () => {
+    const checkFiles = [...htmlFiles, 'js/products-data.js', 'js/products.js', 'js/contact.js', 'js/main.js'];
+    for (const f of checkFiles) {
+      const content = fs.readFileSync(f, 'utf8');
+      assert.doesNotMatch(
+        content,
+        /\b(dtf|screen printing|heat-transfer|embroidery|logo branding|custom-logo-garments|custom branding)\b/i,
+        `Unsupported printing/branding claim found in ${f}`
+      );
     }
   });
 

@@ -154,10 +154,10 @@
     },
     {
       "@type": "Question",
-      "name": "Can wholesalers and sportswear brands request custom manufacturing or logo branding?",
+      "name": "Can wholesalers and retailers discuss requirement-based garment specifications?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Businesses can share reference designs, desired size ratios, fabric requirements, and custom logo or crest branding needs directly with our Sion factory desk for feasibility review and bulk quotation."
+        "text": "Yes. Buyers can discuss preferred fabrics, colour choices, cut styles, pocket builds, and size ratios across M, L, XL, and XXL directly with our Sion factory desk based on workshop feasibility."
       }
     },
     {
@@ -165,7 +165,7 @@
       "name": "What is the minimum order quantity (MOQ) at MA Garments?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Our existing website terms list 100 pieces for standard wholesale packs. For custom specifications, logo branding, or special size ratios, MOQ and production terms are confirmed upon enquiry."
+        "text": "Our existing website terms list 100 pieces for standard wholesale packs. For requirement-based bulk orders or special size ratios, MOQ and production terms are confirmed upon enquiry."
       }
     },
     {
@@ -275,7 +275,7 @@
               </a>
               <a href="/custom-track-pants" class="block px-3.5 py-2 rounded-lg hover:bg-slate-50 transition-colors group/item">
                 <span class="block text-xs font-semibold text-slate-900 group-hover/item:text-blue-700">Custom Track Pants</span>
-                <span class="block text-[11px] text-slate-500">Custom fabric, ratio &amp; branding orders</span>
+                <span class="block text-[11px] text-slate-500">Custom fabric, colour &amp; M–XXL ratio orders</span>
               </a>
               <a href="/gym-track-pants" class="block px-3.5 py-2 rounded-lg hover:bg-slate-50 transition-colors group/item">
                 <span class="block text-xs font-semibold text-slate-900 group-hover/item:text-blue-700">Gym Track Pants</span>
@@ -301,19 +301,15 @@
               <div class="bg-white rounded-xl border border-slate-200 shadow-xl p-2 space-y-0.5">
               <a href="/custom-garment-manufacturer" class="block px-3.5 py-2 rounded-lg hover:bg-slate-50 transition-colors group/item">
                 <span class="block text-xs font-semibold text-slate-900 group-hover/item:text-blue-700">Custom Garment Manufacturing</span>
-                <span class="block text-[11px] text-slate-500">Made to buyer specifications</span>
+                <span class="block text-[11px] text-slate-500">Made to buyer garment specifications</span>
               </a>
               <a href="/bulk-garment-manufacturer" class="block px-3.5 py-2 rounded-lg hover:bg-slate-50 transition-colors group/item">
                 <span class="block text-xs font-semibold text-slate-900 group-hover/item:text-blue-700">Bulk Garment Manufacturing</span>
                 <span class="block text-[11px] text-slate-500">Direct Sion factory production runs</span>
               </a>
-              <a href="/custom-logo-garments" class="block px-3.5 py-2 rounded-lg hover:bg-slate-50 transition-colors group/item">
-                <span class="block text-xs font-semibold text-slate-900 group-hover/item:text-blue-700">Custom Logo Garments</span>
-                <span class="block text-[11px] text-slate-500">Brand crest &amp; logo customisation</span>
-              </a>
               <a href="/wholesale-sportswear" class="block px-3.5 py-2 rounded-lg hover:bg-slate-50 transition-colors group/item">
                 <span class="block text-xs font-semibold text-slate-900 group-hover/item:text-blue-700">Wholesale Sportswear</span>
-                <span class="block text-[11px] text-slate-500">B2B supply for stores &amp; brands</span>
+                <span class="block text-[11px] text-slate-500">B2B supply for stores &amp; distributors</span>
               </a>
               <a href="/garment-manufacturing-process" class="block px-3.5 py-2 rounded-lg hover:bg-slate-50 transition-colors group/item">
                 <span class="block text-xs font-semibold text-slate-900 group-hover/item:text-blue-700">Manufacturing Process</span>
@@ -327,7 +323,55 @@
             </div>
           </div>
 
-          <a href="/locations" data-nav-href="/locations" class="text-sm font-medium transition-colors py-1 relative text-slate-600 hover:text-slate-900">Locations</a>
+          <!-- Locations Dropdown -->
+          <div class="relative" data-nav-dropdown>
+            <div class="flex items-center gap-1">
+              <a href="/locations" data-nav-href="/locations" class="text-sm font-medium transition-colors py-1 relative text-slate-600 hover:text-slate-900">Locations</a>
+              <button type="button" data-nav-trigger aria-expanded="false" aria-label="Toggle Locations menu" class="p-1 text-slate-400 hover:text-slate-700 cursor-pointer">
+                <svg class="w-3.5 h-3.5" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+              </button>
+            </div>
+            <div data-nav-panel class="hidden absolute right-0 top-full pt-2 w-80 z-50">
+              <div class="bg-white rounded-xl border border-slate-200 shadow-xl p-2 space-y-0.5 max-h-[75vh] overflow-y-auto">
+              <a href="/locations" class="block px-3.5 py-2 rounded-lg hover:bg-slate-50 transition-colors group/item">
+                <span class="block text-xs font-semibold text-slate-900 group-hover/item:text-blue-700">All Locations Served Hub</span>
+                <span class="block text-[11px] text-slate-500">Maharashtra, Gujarat &amp; Pan-India supply</span>
+              </a>
+              <a href="/garment-manufacturer-mumbai" class="block px-3.5 py-2 rounded-lg hover:bg-slate-50 transition-colors group/item">
+                <span class="block text-xs font-semibold text-slate-900 group-hover/item:text-blue-700">Mumbai (Sion Factory)</span>
+                <span class="block text-[11px] text-slate-500">Primary manufacturing unit &amp; local wholesale</span>
+              </a>
+              <a href="/garment-manufacturer-thane" class="block px-3.5 py-2 rounded-lg hover:bg-slate-50 transition-colors group/item">
+                <span class="block text-xs font-semibold text-slate-900 group-hover/item:text-blue-700">Thane</span>
+                <span class="block text-[11px] text-slate-500">Direct Mumbai-metro wholesale supply</span>
+              </a>
+              <a href="/garment-manufacturer-navi-mumbai" class="block px-3.5 py-2 rounded-lg hover:bg-slate-50 transition-colors group/item">
+                <span class="block text-xs font-semibold text-slate-900 group-hover/item:text-blue-700">Navi Mumbai</span>
+                <span class="block text-[11px] text-slate-500">Supply across Vashi, Nerul, Panvel &amp; markets</span>
+              </a>
+              <a href="/garment-manufacturer-pune" class="block px-3.5 py-2 rounded-lg hover:bg-slate-50 transition-colors group/item">
+                <span class="block text-xs font-semibold text-slate-900 group-hover/item:text-blue-700">Pune</span>
+                <span class="block text-[11px] text-slate-500">Bulk track pants &amp; sportswear for Pune buyers</span>
+              </a>
+              <a href="/garment-manufacturer-nashik" class="block px-3.5 py-2 rounded-lg hover:bg-slate-50 transition-colors group/item">
+                <span class="block text-xs font-semibold text-slate-900 group-hover/item:text-blue-700">Nashik</span>
+                <span class="block text-[11px] text-slate-500">Wholesale bottom wear for North Maharashtra</span>
+              </a>
+              <a href="/garment-manufacturer-nagpur" class="block px-3.5 py-2 rounded-lg hover:bg-slate-50 transition-colors group/item">
+                <span class="block text-xs font-semibold text-slate-900 group-hover/item:text-blue-700">Nagpur</span>
+                <span class="block text-[11px] text-slate-500">Vidarbha bulk wholesale supply from Mumbai</span>
+              </a>
+              <a href="/garment-manufacturer-latur" class="block px-3.5 py-2 rounded-lg hover:bg-slate-50 transition-colors group/item">
+                <span class="block text-xs font-semibold text-slate-900 group-hover/item:text-blue-700">Latur</span>
+                <span class="block text-[11px] text-slate-500">Marathwada retail &amp; wholesale replenishment</span>
+              </a>
+              <a href="/garment-manufacturer-aurangabad" class="block px-3.5 py-2 rounded-lg hover:bg-slate-50 transition-colors group/item">
+                <span class="block text-xs font-semibold text-slate-900 group-hover/item:text-blue-700">Aurangabad (Chh. Sambhajinagar)</span>
+                <span class="block text-[11px] text-slate-500">Bulk supply for Aurangabad retail markets</span>
+              </a>
+              </div>
+            </div>
+          </div>
 
           <!-- Resources Dropdown -->
           <div class="relative" data-nav-dropdown>
@@ -353,7 +397,7 @@
               </a>
               <a href="/garment-customisation-guide" class="block px-3.5 py-2 rounded-lg hover:bg-slate-50 transition-colors group/item">
                 <span class="block text-xs font-semibold text-slate-900 group-hover/item:text-blue-700">Garment Customisation Guide</span>
-                <span class="block text-[11px] text-slate-500">Preparing specs &amp; branding requirements</span>
+                <span class="block text-[11px] text-slate-500">Preparing garment, fabric, colour &amp; size specs</span>
               </a>
               <a href="/garment-manufacturing-faq" class="block px-3.5 py-2 rounded-lg hover:bg-slate-50 transition-colors group/item">
                 <span class="block text-xs font-semibold text-slate-900 group-hover/item:text-blue-700">Manufacturing FAQ</span>
@@ -446,7 +490,7 @@
               </div>
               <div class="flex items-center gap-2.5 text-xs sm:text-sm font-medium text-slate-700">
                 <span class="w-4 h-4 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center text-[10px] font-bold shrink-0">✓</span>
-                <span>Custom Garment &amp; Logo Branding Enquiries</span>
+                <span>Requirement-Based Bulk Garment Manufacturing</span>
               </div>
               <div class="flex items-center gap-2.5 text-xs sm:text-sm font-medium text-slate-700">
                 <span class="w-4 h-4 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center text-[10px] font-bold shrink-0">✓</span>
@@ -531,7 +575,7 @@
               <span class="stat-unit text-[10px] sm:text-xs font-semibold text-blue-700 uppercase">Pcs MOQ</span>
             </div>
             <div class="stat-title font-semibold text-slate-800 text-xs sm:text-sm mt-1">Standard Wholesale Pack</div>
-            <p class="stat-desc text-slate-500 text-[11px] sm:text-xs mt-1 leading-relaxed">Custom orders quoted per style &amp; branding specs</p>
+            <p class="stat-desc text-slate-500 text-[11px] sm:text-xs mt-1 leading-relaxed">Requirement-based specs confirmed per enquiry</p>
           </div>
         </div>
       </div>
@@ -791,10 +835,10 @@
 
         <div class="mt-10 bg-slate-50 rounded-2xl p-6 sm:p-8 border border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-6">
           <div class="space-y-1 text-center sm:text-left">
-            <h3 class="text-base sm:text-lg font-bold text-slate-900">Looking for custom specifications, branding, or bulk manufacturing?</h3>
-            <p class="text-slate-600 text-xs sm:text-sm">Share your reference garment, fabric preference, size assortment, and logo placement requirements with our production team.</p>
+            <h3 class="text-base sm:text-lg font-bold text-slate-900">Need bulk garment manufacturing or requirement-based sizing?</h3>
+            <p class="text-slate-600 text-xs sm:text-sm">Share your reference garment, fabric preference, colour choices, and M–XXL size assortment with our Sion production team.</p>
           </div>
-          <a href="/custom-garment-manufacturer" class="shrink-0 px-5 py-2.5 bg-slate-900 hover:bg-slate-800 text-white font-semibold text-xs sm:text-sm rounded-lg shadow-xs transition-colors">Explore Custom Manufacturing</a>
+          <a href="/bulk-garment-manufacturer" class="shrink-0 px-5 py-2.5 bg-slate-900 hover:bg-slate-800 text-white font-semibold text-xs sm:text-sm rounded-lg shadow-xs transition-colors">Explore Bulk Manufacturing</a>
         </div>
       </div>
     </section>
@@ -871,19 +915,19 @@
       </div>
     </section>
 
-    <!-- 5. Customisation & Logo Branding Services + 6-Step Process -->
+    <!-- 5. Bulk Garment Manufacturing & Specification-Based Production -->
     <section class="py-16 bg-white border-b border-slate-200">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
           <div class="lg:col-span-5 space-y-4">
             <span class="text-xs font-bold uppercase tracking-widest text-blue-700 block">Manufacturing Capabilities</span>
-            <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">Custom Garment &amp; Logo Branding Manufacturing</h2>
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">Bulk Garment Manufacturing &amp; Specification-Based Supply</h2>
             <p class="text-slate-600 text-sm leading-relaxed">
-              Alongside our standard wholesale catalogue, MA Garments works with sportswear brands, retailers, and bulk buyers who want garments tailored to agreed design specifications and custom logo placement.
+              From our dedicated workshop in Sion, Mumbai, MA Garments handles wholesale carton orders alongside bulk production tailored to agreed garment cuts, fabrics, colourways, and M, L, XL, XXL size breakdowns.
             </p>
             <div class="flex flex-wrap gap-2 pt-2">
-              <a href="/custom-garment-manufacturer" class="px-4 py-2 rounded-lg bg-blue-50 text-blue-800 border border-blue-200 text-xs font-semibold hover:bg-blue-100 transition-colors">Custom Garment Manufacturing</a>
-              <a href="/custom-logo-garments" class="px-4 py-2 rounded-lg bg-slate-100 text-slate-800 border border-slate-200 text-xs font-semibold hover:bg-slate-200 transition-colors">Logo Customisation</a>
+              <a href="/bulk-garment-manufacturer" class="px-4 py-2 rounded-lg bg-blue-50 text-blue-800 border border-blue-200 text-xs font-semibold hover:bg-blue-100 transition-colors">Bulk Garment Manufacturing</a>
+              <a href="/custom-garment-manufacturer" class="px-4 py-2 rounded-lg bg-slate-100 text-slate-800 border border-slate-200 text-xs font-semibold hover:bg-slate-200 transition-colors">Requirement-Based Manufacturing</a>
               <a href="/wholesale-sportswear" class="px-4 py-2 rounded-lg bg-slate-100 text-slate-800 border border-slate-200 text-xs font-semibold hover:bg-slate-200 transition-colors">Wholesale Sportswear</a>
             </div>
           </div>
@@ -901,8 +945,8 @@
             </div>
             <div class="p-4 rounded-xl bg-slate-50 border border-slate-200">
               <span class="text-xs font-black text-blue-700">STEP 03</span>
-              <h3 class="text-sm font-bold text-slate-900 mt-1">Logo &amp; Customisation Review</h3>
-              <p class="text-xs text-slate-600 mt-1">Logo placement, custom branding elements, and pocket/waistband detailing are reviewed.</p>
+              <h3 class="text-sm font-bold text-slate-900 mt-1">Pocket, Hem &amp; Construction Review</h3>
+              <p class="text-xs text-slate-600 mt-1">Pocket style, waistband elastic, drawstring finish, and cuff vs straight hem details are aligned.</p>
             </div>
             <div class="p-4 rounded-xl bg-slate-50 border border-slate-200">
               <span class="text-xs font-black text-blue-700">STEP 04–06</span>
@@ -980,17 +1024,17 @@
         </details>
         <details class="group bg-white rounded-xl border border-slate-200 p-5 open:border-blue-300 open:shadow-xs transition-all">
           <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-bold text-sm sm:text-base text-slate-900">
-            <span>Can wholesalers and sportswear brands request custom manufacturing or logo branding?</span>
+            <span>Can wholesalers and retailers discuss requirement-based garment specifications?</span>
             <span class="text-blue-700 text-lg leading-none shrink-0 group-open:rotate-45 transition-transform">+</span>
           </summary>
-          <p class="text-slate-600 text-xs sm:text-sm leading-relaxed mt-3 pt-3 border-t border-slate-100">Yes. Businesses can share reference designs, desired size ratios, fabric requirements, and custom logo or crest branding needs directly with our Sion factory desk for feasibility review and bulk quotation.</p>
+          <p class="text-slate-600 text-xs sm:text-sm leading-relaxed mt-3 pt-3 border-t border-slate-100">Yes. Buyers can discuss preferred fabrics, colour choices, cut styles, pocket builds, and size ratios across M, L, XL, and XXL directly with our Sion factory desk based on workshop feasibility.</p>
         </details>
         <details class="group bg-white rounded-xl border border-slate-200 p-5 open:border-blue-300 open:shadow-xs transition-all">
           <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-bold text-sm sm:text-base text-slate-900">
             <span>What is the minimum order quantity (MOQ) at MA Garments?</span>
             <span class="text-blue-700 text-lg leading-none shrink-0 group-open:rotate-45 transition-transform">+</span>
           </summary>
-          <p class="text-slate-600 text-xs sm:text-sm leading-relaxed mt-3 pt-3 border-t border-slate-100">Our existing website terms list 100 pieces for standard wholesale packs. For custom specifications, logo branding, or special size ratios, MOQ and production terms are confirmed upon enquiry.</p>
+          <p class="text-slate-600 text-xs sm:text-sm leading-relaxed mt-3 pt-3 border-t border-slate-100">Our existing website terms list 100 pieces for standard wholesale packs. For requirement-based bulk orders or special size ratios, MOQ and production terms are confirmed upon enquiry.</p>
         </details>
         <details class="group bg-white rounded-xl border border-slate-200 p-5 open:border-blue-300 open:shadow-xs transition-all">
           <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-bold text-sm sm:text-base text-slate-900">
@@ -1054,7 +1098,7 @@
           </div>
           <div>
             <h4 class="font-semibold text-white mb-0.5">200–300 Pcs Daily Capacity</h4>
-            <p class="text-slate-400 text-xs">Consistent M, L, XL, XXL grading, verified GSM fabrics &amp; custom branding enquiries.</p>
+            <p class="text-slate-400 text-xs">Consistent M, L, XL, XXL grading, verified GSM fabrics &amp; bulk order production.</p>
           </div>
         </div>
 
@@ -1107,7 +1151,8 @@
           <ul class="space-y-2 text-xs sm:text-sm">
             <li><a href="/custom-garment-manufacturer" class="hover:text-white transition-colors text-slate-400 hover:underline">Custom Garment Manufacturing</a></li>
             <li><a href="/bulk-garment-manufacturer" class="hover:text-white transition-colors text-slate-400 hover:underline">Bulk Garment Manufacturing</a></li>
-            <li><a href="/custom-logo-garments" class="hover:text-white transition-colors text-slate-400 hover:underline">Custom Logo Garments</a></li>
+            <li><a href="/garment-manufacturer-mumbai" class="hover:text-white transition-colors text-slate-400 hover:underline">Mumbai Garment Manufacturer</a></li>
+            <li><a href="/wholesale-sportswear" class="hover:text-white transition-colors text-slate-400 hover:underline">Wholesale Sportswear</a></li>
             <li><a href="/garment-manufacturing-process" class="hover:text-white transition-colors text-slate-400 hover:underline">Manufacturing Process</a></li>
             <li><a href="/quality-control" class="hover:text-white transition-colors text-slate-400 hover:underline">Quality Control</a></li>
             <li><a href="/locations" class="hover:text-white transition-colors text-slate-400 hover:underline">Locations We Serve</a></li>

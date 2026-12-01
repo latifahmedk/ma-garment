@@ -22,12 +22,12 @@ function buildHomePage(products) {
       a: 'All standard manufactured track pants and bottom-wear lines are graded in four core sizes: M, L, XL, and XXL.'
     },
     {
-      q: 'Can wholesalers and sportswear brands request custom manufacturing or logo branding?',
-      a: 'Yes. Businesses can share reference designs, desired size ratios, fabric requirements, and custom logo or crest branding needs directly with our Sion factory desk for feasibility review and bulk quotation.'
+      q: 'Can wholesalers and retailers discuss requirement-based garment specifications?',
+      a: 'Yes. Buyers can discuss preferred fabrics, colour choices, cut styles, pocket builds, and size ratios across M, L, XL, and XXL directly with our Sion factory desk based on workshop feasibility.'
     },
     {
       q: 'What is the minimum order quantity (MOQ) at MA Garments?',
-      a: 'Our existing website terms list 100 pieces for standard wholesale packs. For custom specifications, logo branding, or special size ratios, MOQ and production terms are confirmed upon enquiry.'
+      a: 'Our existing website terms list 100 pieces for standard wholesale packs. For requirement-based bulk orders or special size ratios, MOQ and production terms are confirmed upon enquiry.'
     },
     {
       q: 'Does MA Garments supply wholesale buyers outside Mumbai?',
@@ -67,7 +67,7 @@ function buildHomePage(products) {
               </div>
               <div class="flex items-center gap-2.5 text-xs sm:text-sm font-medium text-slate-700">
                 <span class="w-4 h-4 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center text-[10px] font-bold shrink-0">✓</span>
-                <span>Custom Garment &amp; Logo Branding Enquiries</span>
+                <span>Requirement-Based Bulk Garment Manufacturing</span>
               </div>
               <div class="flex items-center gap-2.5 text-xs sm:text-sm font-medium text-slate-700">
                 <span class="w-4 h-4 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center text-[10px] font-bold shrink-0">✓</span>
@@ -157,7 +157,7 @@ function buildHomePage(products) {
               <span class="stat-unit text-[10px] sm:text-xs font-semibold text-blue-700 uppercase">Pcs MOQ</span>
             </div>
             <div class="stat-title font-semibold text-slate-800 text-xs sm:text-sm mt-1">Standard Wholesale Pack</div>
-            <p class="stat-desc text-slate-500 text-[11px] sm:text-xs mt-1 leading-relaxed">Custom orders quoted per style &amp; branding specs</p>
+            <p class="stat-desc text-slate-500 text-[11px] sm:text-xs mt-1 leading-relaxed">Requirement-based specs confirmed per enquiry</p>
           </div>
         </div>
       </div>
@@ -186,10 +186,10 @@ ${renderStaticProductCards(featuredProducts, { priorityCount: 2 })}
 
         <div class="mt-10 bg-slate-50 rounded-2xl p-6 sm:p-8 border border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-6">
           <div class="space-y-1 text-center sm:text-left">
-            <h3 class="text-base sm:text-lg font-bold text-slate-900">Looking for custom specifications, branding, or bulk manufacturing?</h3>
-            <p class="text-slate-600 text-xs sm:text-sm">Share your reference garment, fabric preference, size assortment, and logo placement requirements with our production team.</p>
+            <h3 class="text-base sm:text-lg font-bold text-slate-900">Need bulk garment manufacturing or requirement-based sizing?</h3>
+            <p class="text-slate-600 text-xs sm:text-sm">Share your reference garment, fabric preference, colour choices, and M–XXL size assortment with our Sion production team.</p>
           </div>
-          <a href="/custom-garment-manufacturer" class="shrink-0 px-5 py-2.5 bg-slate-900 hover:bg-slate-800 text-white font-semibold text-xs sm:text-sm rounded-lg shadow-xs transition-colors">Explore Custom Manufacturing</a>
+          <a href="/bulk-garment-manufacturer" class="shrink-0 px-5 py-2.5 bg-slate-900 hover:bg-slate-800 text-white font-semibold text-xs sm:text-sm rounded-lg shadow-xs transition-colors">Explore Bulk Manufacturing</a>
         </div>
       </div>
     </section>
@@ -266,19 +266,19 @@ ${renderStaticProductCards(featuredProducts, { priorityCount: 2 })}
       </div>
     </section>
 
-    <!-- 5. Customisation & Logo Branding Services + 6-Step Process -->
+    <!-- 5. Bulk Garment Manufacturing & Specification-Based Production -->
     <section class="py-16 bg-white border-b border-slate-200">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
           <div class="lg:col-span-5 space-y-4">
             <span class="text-xs font-bold uppercase tracking-widest text-blue-700 block">Manufacturing Capabilities</span>
-            <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">Custom Garment &amp; Logo Branding Manufacturing</h2>
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">Bulk Garment Manufacturing &amp; Specification-Based Supply</h2>
             <p class="text-slate-600 text-sm leading-relaxed">
-              Alongside our standard wholesale catalogue, MA Garments works with sportswear brands, retailers, and bulk buyers who want garments tailored to agreed design specifications and custom logo placement.
+              From our dedicated workshop in Sion, Mumbai, MA Garments handles wholesale carton orders alongside bulk production tailored to agreed garment cuts, fabrics, colourways, and M, L, XL, XXL size breakdowns.
             </p>
             <div class="flex flex-wrap gap-2 pt-2">
-              <a href="/custom-garment-manufacturer" class="px-4 py-2 rounded-lg bg-blue-50 text-blue-800 border border-blue-200 text-xs font-semibold hover:bg-blue-100 transition-colors">Custom Garment Manufacturing</a>
-              <a href="/custom-logo-garments" class="px-4 py-2 rounded-lg bg-slate-100 text-slate-800 border border-slate-200 text-xs font-semibold hover:bg-slate-200 transition-colors">Logo Customisation</a>
+              <a href="/bulk-garment-manufacturer" class="px-4 py-2 rounded-lg bg-blue-50 text-blue-800 border border-blue-200 text-xs font-semibold hover:bg-blue-100 transition-colors">Bulk Garment Manufacturing</a>
+              <a href="/custom-garment-manufacturer" class="px-4 py-2 rounded-lg bg-slate-100 text-slate-800 border border-slate-200 text-xs font-semibold hover:bg-slate-200 transition-colors">Requirement-Based Manufacturing</a>
               <a href="/wholesale-sportswear" class="px-4 py-2 rounded-lg bg-slate-100 text-slate-800 border border-slate-200 text-xs font-semibold hover:bg-slate-200 transition-colors">Wholesale Sportswear</a>
             </div>
           </div>
@@ -296,8 +296,8 @@ ${renderStaticProductCards(featuredProducts, { priorityCount: 2 })}
             </div>
             <div class="p-4 rounded-xl bg-slate-50 border border-slate-200">
               <span class="text-xs font-black text-blue-700">STEP 03</span>
-              <h3 class="text-sm font-bold text-slate-900 mt-1">Logo &amp; Customisation Review</h3>
-              <p class="text-xs text-slate-600 mt-1">Logo placement, custom branding elements, and pocket/waistband detailing are reviewed.</p>
+              <h3 class="text-sm font-bold text-slate-900 mt-1">Pocket, Hem &amp; Construction Review</h3>
+              <p class="text-xs text-slate-600 mt-1">Pocket style, waistband elastic, drawstring finish, and cuff vs straight hem details are aligned.</p>
             </div>
             <div class="p-4 rounded-xl bg-slate-50 border border-slate-200">
               <span class="text-xs font-black text-blue-700">STEP 04–06</span>
@@ -418,7 +418,7 @@ function buildProductsPage(products, categories) {
             Wholesale Track Pants &amp; Sports Lowers Collection
           </h1>
           <p class="text-slate-600 text-sm sm:text-base max-w-3xl leading-relaxed">
-            Every manufactured track pant style shown below is cut, stitched, and quality-checked in our Sion, Mumbai factory in sizes <strong>M, L, XL, and XXL</strong>. Need custom specifications, logo branding, or bulk sports shorts enquiries? Explore our specialised pages below.
+            Every manufactured track pant style shown below is cut, stitched, and quality-checked in our Sion, Mumbai factory in sizes <strong>M, L, XL, and XXL</strong>. Need requirement-based fabric/size bulk orders or sports shorts enquiries? Explore our specialised pages below.
           </p>
           <div class="flex flex-wrap gap-2 pt-1 text-xs">
             <a href="/track-pants-manufacturer" class="px-3 py-1.5 rounded-md bg-white border border-slate-200 hover:border-blue-400 font-semibold text-slate-700 hover:text-blue-700">Track Pants Manufacturer</a>
@@ -470,8 +470,8 @@ ${renderStaticProductCards(products, { priorityCount: 2 })}
               <p>Standard wholesale cartons include M, L, XL, and XXL sizes in 12-piece inner bundles and 120-piece master cartons.</p>
             </div>
             <div class="p-4 rounded-xl bg-slate-800/80 border border-slate-700 space-y-1.5">
-              <strong class="text-white block text-sm">2. Custom Branding &amp; Ratio</strong>
-              <p>Custom logo placement, branding requirements, or specific size breakdowns can be discussed for bulk runs.</p>
+              <strong class="text-white block text-sm">2. Requirement-Based Specs &amp; Ratios</strong>
+              <p>Fabric choices, colour assortment, cut preferences, and M–XXL size breakdowns can be discussed on bulk runs.</p>
             </div>
             <div class="p-4 rounded-xl bg-slate-800/80 border border-slate-700 space-y-1.5">
               <strong class="text-white block text-sm">3. Pan-India Dispatch</strong>
@@ -666,7 +666,7 @@ function buildContactPage() {
             Wholesale Enquiries &amp; Factory Contact
           </h1>
           <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
-            Connect directly with MA Garments in Sion, Mumbai for wholesale track pants cartons, custom manufacturing requirements, logo customisation discussions, or sports shorts bulk enquiries.
+            Connect directly with MA Garments in Sion, Mumbai for wholesale track pants cartons, requirement-based garment manufacturing (fabric, colours, M–XXL sizes, and designs), or sports shorts bulk enquiries.
           </p>
         </div>
 
@@ -753,7 +753,7 @@ function buildContactPage() {
 
               <div>
                 <label for="message" class="block text-xs font-semibold text-slate-700 mb-1.5">Specific Requirements / Notes (Optional)</label>
-                <textarea id="message" name="message" rows="3" placeholder="Mention sizes (M, L, XL, XXL), estimated quantity, custom logo/branding requirements, or fabric preference..." class="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-blue-600 placeholder:text-slate-400 resize-none"></textarea>
+                <textarea id="message" name="message" rows="3" placeholder="Mention sizes (M, L, XL, XXL), estimated quantity, fabric/colour preferences, or garment design details..." class="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-blue-600 placeholder:text-slate-400 resize-none"></textarea>
               </div>
 
               <button type="submit" class="w-full py-3.5 px-6 bg-blue-700 hover:bg-blue-800 text-white font-semibold text-sm rounded-lg shadow-sm transition-all flex items-center justify-center gap-2 cursor-pointer">
@@ -781,7 +781,7 @@ function buildContactPage() {
               <h3 class="text-lg font-bold text-white">Order Discussion Guidelines</h3>
               <ul class="space-y-3 text-xs text-slate-300">
                 <li><strong>Standard MOQ (Existing Packs):</strong> 100 pieces per style in assorted M, L, XL, XXL packs.</li>
-                <li><strong>Custom &amp; Branded Orders:</strong> Quantity, fabric options, and logo branding feasibility are confirmed directly on enquiry.</li>
+                <li><strong>Custom-Specification Orders:</strong> Quantity, fabric options, colour choices, and garment cut details are confirmed directly on enquiry.</li>
                 <li><strong>Helpful Guides:</strong> Review our <a href="/wholesale-order-process" class="text-blue-300 underline">Wholesale Order Process</a>, <a href="/garment-customisation-guide" class="text-blue-300 underline">Customisation Guide</a>, and <a href="/garment-manufacturing-faq" class="text-blue-300 underline">FAQs</a>.</li>
               </ul>
             </div>
@@ -831,38 +831,89 @@ function buildLocationsHubPage() {
     </section>
 
     <section class="py-14 bg-white border-b border-slate-200">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-2 gap-6">
-        <div class="p-6 rounded-2xl border border-slate-200 bg-slate-50/70 space-y-3">
-          <span class="text-xs font-bold uppercase tracking-wider text-blue-700">Primary Region (Phase 2 Pages Coming Next)</span>
-          <h2 class="text-xl font-bold text-slate-900">Maharashtra Wholesale Markets</h2>
-          <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">Direct local dispatch across Mumbai markets (Dadar, Crawford Market, Sion, Kurla) and Bhiwandi transport hubs to regional buyers across:</p>
-          <ul class="grid grid-cols-2 gap-2 text-xs font-semibold text-slate-800 pt-1">
-            <li>• Mumbai &amp; Suburbs</li>
-            <li>• Thane &amp; Bhiwandi</li>
-            <li>• Navi Mumbai</li>
-            <li>• Pune</li>
-            <li>• Nashik</li>
-            <li>• Nagpur</li>
-            <li>• Latur</li>
-            <li>• Chhatrapati Sambhajinagar</li>
-            <li>• Kolhapur</li>
-            <li>• Solapur, Amravati, Sangli</li>
-          </ul>
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+        <div class="space-y-4">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-wider text-blue-700">Phase 2 Active • Maharashtra Wholesale Supply</span>
+              <h2 class="text-2xl font-extrabold text-slate-900 mt-1">Maharashtra Cities &amp; Regional Markets Served From Sion, Mumbai</h2>
+            </div>
+            <span class="text-xs text-slate-500">All garments manufactured exclusively in Sion, Mumbai</span>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            <a href="/garment-manufacturer-mumbai" class="p-5 rounded-xl border-2 border-blue-200 bg-blue-50/40 hover:border-blue-500 transition-all space-y-1.5">
+              <span class="text-[11px] font-bold uppercase tracking-wider text-blue-700">Manufacturing Hub</span>
+              <h3 class="text-base font-bold text-slate-900">Mumbai (Sion Factory)</h3>
+              <p class="text-xs text-slate-600">Primary workshop unit &amp; local wholesale supply for Dadar, Crawford Market &amp; suburbs.</p>
+              <span class="text-xs font-semibold text-blue-700 block pt-1">Explore Mumbai Page →</span>
+            </a>
+
+            <a href="/garment-manufacturer-thane" class="p-5 rounded-xl border border-slate-200 bg-slate-50/70 hover:border-blue-400 transition-all space-y-1.5">
+              <span class="text-[11px] font-bold uppercase tracking-wider text-slate-500">MMR Region</span>
+              <h3 class="text-base font-bold text-slate-900">Thane</h3>
+              <p class="text-xs text-slate-600">Track pants, sports pants &amp; shorts supply for Thane, Kalyan-Dombivli &amp; Bhiwandi buyers.</p>
+              <span class="text-xs font-semibold text-blue-700 block pt-1">Explore Thane Page →</span>
+            </a>
+
+            <a href="/garment-manufacturer-navi-mumbai" class="p-5 rounded-xl border border-slate-200 bg-slate-50/70 hover:border-blue-400 transition-all space-y-1.5">
+              <span class="text-[11px] font-bold uppercase tracking-wider text-slate-500">MMR Region</span>
+              <h3 class="text-base font-bold text-slate-900">Navi Mumbai</h3>
+              <p class="text-xs text-slate-600">Wholesale bottom wear for Vashi, Nerul, Panvel, Kharghar &amp; retail corridors.</p>
+              <span class="text-xs font-semibold text-blue-700 block pt-1">Explore Navi Mumbai Page →</span>
+            </a>
+
+            <a href="/garment-manufacturer-pune" class="p-5 rounded-xl border border-slate-200 bg-slate-50/70 hover:border-blue-400 transition-all space-y-1.5">
+              <span class="text-[11px] font-bold uppercase tracking-wider text-slate-500">Western Maharashtra</span>
+              <h3 class="text-base font-bold text-slate-900">Pune</h3>
+              <p class="text-xs text-slate-600">Gym wear, joggers &amp; athletic track pants for Pune, Pimpri-Chinchwad &amp; retail hubs.</p>
+              <span class="text-xs font-semibold text-blue-700 block pt-1">Explore Pune Page →</span>
+            </a>
+
+            <a href="/garment-manufacturer-nashik" class="p-5 rounded-xl border border-slate-200 bg-slate-50/70 hover:border-blue-400 transition-all space-y-1.5">
+              <span class="text-[11px] font-bold uppercase tracking-wider text-slate-500">North Maharashtra</span>
+              <h3 class="text-base font-bold text-slate-900">Nashik</h3>
+              <p class="text-xs text-slate-600">Bulk track pants &amp; sportswear replenishment for Nashik and surrounding districts.</p>
+              <span class="text-xs font-semibold text-blue-700 block pt-1">Explore Nashik Page →</span>
+            </a>
+
+            <a href="/garment-manufacturer-nagpur" class="p-5 rounded-xl border border-slate-200 bg-slate-50/70 hover:border-blue-400 transition-all space-y-1.5">
+              <span class="text-[11px] font-bold uppercase tracking-wider text-slate-500">Vidarbha</span>
+              <h3 class="text-base font-bold text-slate-900">Nagpur</h3>
+              <p class="text-xs text-slate-600">Central India wholesale supply of lightweight NS cargo &amp; 4-way Lycra track pants.</p>
+              <span class="text-xs font-semibold text-blue-700 block pt-1">Explore Nagpur Page →</span>
+            </a>
+
+            <a href="/garment-manufacturer-latur" class="p-5 rounded-xl border border-slate-200 bg-slate-50/70 hover:border-blue-400 transition-all space-y-1.5">
+              <span class="text-[11px] font-bold uppercase tracking-wider text-slate-500">Marathwada</span>
+              <h3 class="text-base font-bold text-slate-900">Latur</h3>
+              <p class="text-xs text-slate-600">Wholesale menswear track pants &amp; joggers supplied to Latur dealers and cloth shops.</p>
+              <span class="text-xs font-semibold text-blue-700 block pt-1">Explore Latur Page →</span>
+            </a>
+
+            <a href="/garment-manufacturer-aurangabad" class="p-5 rounded-xl border border-slate-200 bg-slate-50/70 hover:border-blue-400 transition-all space-y-1.5">
+              <span class="text-[11px] font-bold uppercase tracking-wider text-slate-500">Marathwada</span>
+              <h3 class="text-base font-bold text-slate-900">Aurangabad (Chh. Sambhajinagar)</h3>
+              <p class="text-xs text-slate-600">Bulk track pants &amp; activewear packs for Aurangabad wholesale traders and stores.</p>
+              <span class="text-xs font-semibold text-blue-700 block pt-1">Explore Aurangabad Page →</span>
+            </a>
+          </div>
+          <p class="text-xs text-slate-500 pt-1">Additional Maharashtra markets served on enquiry include Kolhapur, Solapur, Amravati, and Sangli.</p>
         </div>
 
         <div class="p-6 rounded-2xl border border-slate-200 bg-slate-50/70 space-y-3">
-          <span class="text-xs font-bold uppercase tracking-wider text-blue-700">Secondary Regions (Phase 3 Expansion)</span>
-          <h2 class="text-xl font-bold text-slate-900">Gujarat &amp; Neighbouring States</h2>
-          <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">Serving multi-brand retailers, garment distributors, and sportswear buyers via overnight and express road parcel routes from Mumbai:</p>
-          <ul class="grid grid-cols-2 gap-2 text-xs font-semibold text-slate-800 pt-1">
-            <li>• Surat &amp; Vapi</li>
+          <span class="text-xs font-bold uppercase tracking-wider text-blue-700">Upcoming Regional Expansion (Phase 3 &amp; 4)</span>
+          <h2 class="text-xl font-bold text-slate-900">Gujarat, Neighbouring States &amp; Pan-India Supply</h2>
+          <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">We also accept wholesale enquiries from multi-brand retailers, garment distributors, and bulk buyers across neighbouring states via transport booking from Mumbai:</p>
+          <ul class="grid grid-cols-2 sm:grid-cols-4 gap-2 text-xs font-semibold text-slate-800 pt-1">
+            <li>• Surat &amp; Vapi (Gujarat)</li>
             <li>• Ahmedabad &amp; Vadodara</li>
             <li>• Rajkot, Bharuch, Gandhinagar</li>
             <li>• Indore, Bhopal, Jabalpur (MP)</li>
             <li>• Panaji &amp; Margao (Goa)</li>
             <li>• Bengaluru, Belgaum, Hubli</li>
             <li>• Hyderabad (Telangana)</li>
-            <li>• Pan-India Major Markets</li>
+            <li>• Pan-India Major Cities</li>
           </ul>
         </div>
       </div>
@@ -876,7 +927,7 @@ function buildLocationsHubPage() {
         </a>
         <a href="/custom-garment-manufacturer" class="p-5 bg-white rounded-xl border border-slate-200 hover:border-blue-400 transition-all">
           <h3 class="text-sm font-bold text-slate-900">Custom Garment Manufacturing</h3>
-          <p class="text-xs text-slate-600 mt-1">Made-to-spec production and branding from Sion, Mumbai.</p>
+          <p class="text-xs text-slate-600 mt-1">Requirement-based specs, fabrics, colours &amp; sizing from Sion, Mumbai.</p>
         </a>
         <a href="/contact" class="p-5 bg-white rounded-xl border border-slate-200 hover:border-blue-400 transition-all">
           <h3 class="text-sm font-bold text-slate-900">Enquire From Your City</h3>

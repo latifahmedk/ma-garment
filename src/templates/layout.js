@@ -282,7 +282,20 @@ ${renderDropdownItems(NAV_DROPDOWNS.manufacturing)}
             </div>
           </div>
 
-          <a href="/locations" data-nav-href="/locations" class="${linkClass('/locations')}">Locations</a>
+          <!-- Locations Dropdown -->
+          <div class="relative" data-nav-dropdown>
+            <div class="flex items-center gap-1">
+              <a href="/locations" data-nav-href="/locations" class="${linkClass('/locations')}">Locations</a>
+              <button type="button" data-nav-trigger aria-expanded="false" aria-label="Toggle Locations menu" class="p-1 text-slate-400 hover:text-slate-700 cursor-pointer">
+                <svg class="w-3.5 h-3.5" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+              </button>
+            </div>
+            <div data-nav-panel class="hidden absolute right-0 top-full pt-2 w-80 z-50">
+              <div class="bg-white rounded-xl border border-slate-200 shadow-xl p-2 space-y-0.5 max-h-[75vh] overflow-y-auto">
+${renderDropdownItems(NAV_DROPDOWNS.locations)}
+              </div>
+            </div>
+          </div>
 
           <!-- Resources Dropdown -->
           <div class="relative" data-nav-dropdown>
@@ -390,7 +403,7 @@ function renderFooter() {
           </div>
           <div>
             <h4 class="font-semibold text-white mb-0.5">200–300 Pcs Daily Capacity</h4>
-            <p class="text-slate-400 text-xs">Consistent M, L, XL, XXL grading, verified GSM fabrics &amp; custom branding enquiries.</p>
+            <p class="text-slate-400 text-xs">Consistent M, L, XL, XXL grading, verified GSM fabrics &amp; bulk order production.</p>
           </div>
         </div>
 
@@ -443,7 +456,8 @@ function renderFooter() {
           <ul class="space-y-2 text-xs sm:text-sm">
             <li><a href="/custom-garment-manufacturer" class="hover:text-white transition-colors text-slate-400 hover:underline">Custom Garment Manufacturing</a></li>
             <li><a href="/bulk-garment-manufacturer" class="hover:text-white transition-colors text-slate-400 hover:underline">Bulk Garment Manufacturing</a></li>
-            <li><a href="/custom-logo-garments" class="hover:text-white transition-colors text-slate-400 hover:underline">Custom Logo Garments</a></li>
+            <li><a href="/garment-manufacturer-mumbai" class="hover:text-white transition-colors text-slate-400 hover:underline">Mumbai Garment Manufacturer</a></li>
+            <li><a href="/wholesale-sportswear" class="hover:text-white transition-colors text-slate-400 hover:underline">Wholesale Sportswear</a></li>
             <li><a href="/garment-manufacturing-process" class="hover:text-white transition-colors text-slate-400 hover:underline">Manufacturing Process</a></li>
             <li><a href="/quality-control" class="hover:text-white transition-colors text-slate-400 hover:underline">Quality Control</a></li>
             <li><a href="/locations" class="hover:text-white transition-colors text-slate-400 hover:underline">Locations We Serve</a></li>
@@ -750,12 +764,14 @@ function renderProductModals() {
 function renderCTASection({
   badge = 'Direct Manufacturer • Authentic Factory Rates',
   heading = 'Discuss Wholesale or Custom Garment Manufacturing From Mumbai',
-  subtext = 'Whether you need regular wholesale cartons in sizes M, L, XL, XXL or custom manufacturing for your sportswear brand or store, share your requirements directly with our Sion production desk.',
+  subtext = 'Whether you need regular wholesale cartons in sizes M, L, XL, XXL or requirement-based bulk orders for your store or business, share your requirements directly with our Sion production desk.',
   productParam = '',
-  topicParam = ''
+  topicParam = '',
+  cityParam = ''
 } = {}) {
   const queryParts = [];
   if (productParam) queryParts.push(`product=${encodeURIComponent(productParam)}`);
+  if (cityParam) queryParts.push(`city=${encodeURIComponent(cityParam)}`);
   if (topicParam) queryParts.push(`topic=${encodeURIComponent(topicParam)}`);
   const contactUrl = queryParts.length ? `/contact?${queryParts.join('&')}` : '/contact';
   const waMsg = `Hello MA Garments! I would like to discuss wholesale or custom garment manufacturing${topicParam ? ` (${topicParam})` : ''}. Please share details.`;

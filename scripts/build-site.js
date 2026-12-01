@@ -15,7 +15,9 @@ const {
 } = require('../src/templates/core-pages');
 const productPages = require('../src/data/product-pages');
 const servicePages = require('../src/data/service-pages');
+const maharashtraLocations = require('../src/data/location-pages-mh');
 const { renderLandingPage } = require('../src/templates/landing-page');
+const { renderLocationPage } = require('../src/templates/location-page');
 
 function buildSite() {
   const { products, categories } = loadProductsCatalog();
@@ -46,12 +48,17 @@ function buildSite() {
     writePage(pageDef.fileName, pageDef.slug, renderLandingPage(pageDef, products));
   }
 
-  // 4. Service, Trust & Guide Pages (10)
+  // 4. Service, Trust & Guide Pages
   for (const pageDef of servicePages) {
     writePage(pageDef.fileName, pageDef.slug, renderLandingPage(pageDef, products));
   }
 
-  // 5. Generate clean XML Sitemap (no changefreq/priority)
+  // 5. Phase 2: Maharashtra Location Pages (8)
+  for (const locDef of maharashtraLocations) {
+    writePage(locDef.fileName, locDef.slug, renderLocationPage(locDef, products));
+  }
+
+  // 6. Generate clean XML Sitemap (no changefreq/priority)
   const sitemapXml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${sitemapUrls

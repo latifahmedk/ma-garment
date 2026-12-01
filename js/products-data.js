@@ -203,14 +203,14 @@ window.PRODUCTS_DATA = [
     packaging:
       "Individual transparent polybag, 12 pcs inner bundle, 120 pcs master corrugated carton",
     description:
-      "High-demand tactical military camouflage track pants manufactured with premium 220 GSM 4-way stretch NS Lycra. Engineered with authentic military camo print, heavy-gauge elastic waistband with braided drawstring, deep D-type open scoop pockets with MA Garments branding, and reinforced twin-needle hems for superior athletic durability.",
+      "High-demand tactical military camouflage track pants manufactured with premium 220 GSM 4-way stretch NS Lycra. Engineered with authentic military camo print, heavy-gauge elastic waistband with braided drawstring, deep D-type open scoop pockets, and reinforced twin-needle hems for superior athletic durability.",
     specifications: {
       fabricComposition:
         "88% Micro Polyester, 12% Spandex / 4-Way Stretch Camo Lycra",
       waistband:
         "45mm heavy-gauge knit elastic with internal flat braided drawstring & reinforced eyelets",
       pockets:
-        "Dual side open D-type scoop pockets with precision MA Garments logo print",
+        "Dual side open D-type scoop pockets with clean stitched pocket trim",
       stitching:
         "4-thread overlock interlock with double-needle flatlock hems",
       ankleFinish:
@@ -219,7 +219,7 @@ window.PRODUCTS_DATA = [
     highlights: [
       "Authentic military camouflage print in 3 high-moving colorways",
       "Full 360-degree 4-way elasticity that holds shape after wash",
-      "Deep D-type open scoop pockets with precision MA Garments crest",
+      "Deep D-type open scoop pockets with durable seam reinforcement",
       "Standard assorted sizes: M, L, XL, XXL (custom ratio available on bulk enquiry)",
     ],
   },
@@ -531,7 +531,7 @@ window.PRODUCTS_DATA = [
     highlights: [
       "Distinctive horizontal micro-ribbed striated melange weave offering rich athletic texture",
       "Dual curved D-type scoop pockets with secondary horizontal coin zipper pocket & red XL side seam tab",
-      "Signature crowned circular crest embroidery on thigh with authentic detailing",
+      "Clean thigh seam detailing with double-needle reinforced construction",
       "Standard assorted sizes: M, L, XL, XXL (custom ratio available on bulk enquiry)",
     ],
   },

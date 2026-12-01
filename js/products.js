@@ -14,7 +14,7 @@
   const DETAIL_LABELS = [
     { key: "full", label: "Full Pant View", badge: "Full Silhouette" },
     { key: "waist", label: "Waist Detail", badge: "Waist & Elastic" },
-    { key: "pocket", label: "Pocket & Logo Detail", badge: "Pocket & Zipper" },
+    { key: "pocket", label: "Pocket Detail", badge: "Pocket & Zipper" },
     { key: "bottom", label: "Bottom Detail", badge: "Ankle & Hem" },
   ];
 

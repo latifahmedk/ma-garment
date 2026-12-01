@@ -27,7 +27,7 @@ document.addEventListener("DOMContentLoaded", function () {
     });
 
     // Add confirmed inquiry categories for product/service landing pages
-    ["Sports Shorts (Bulk / Custom Enquiry)", "Custom Garment Manufacturing", "Custom Logo Branding"].forEach((extraLabel) => {
+    ["Sports Shorts (Bulk / Custom Enquiry)", "Bulk Garment Manufacturing", "Custom Requirement Garment Order"].forEach((extraLabel) => {
       const opt = document.createElement("option");
       opt.value = extraLabel;
       opt.textContent = extraLabel;

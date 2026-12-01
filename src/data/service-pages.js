@@ -6,34 +6,34 @@ module.exports = [
     breadcrumbName: 'Custom Garment Manufacturing',
     title: 'Custom Garment Manufacturer in Mumbai, India | MA Garments',
     description:
-      'Custom track pants, sports pants & sports shorts manufacturer in Sion, Mumbai. Share your design, fabric, size assortment (M-XXL) & branding brief for bulk orders.',
+      'Custom track pants, sports pants & sports shorts manufacturer in Sion, Mumbai. Share your garment design, fabric, colour, and M-XXL size brief for bulk orders.',
     badge: 'Custom B2B Production • Sion, Mumbai',
     h1: 'Custom Garment Manufacturer in Mumbai – Built to Buyer Specifications',
     intro:
-      'MA Garments partners with sportswear labels, retail chains, wholesalers, and institutional buyers who require bottom-wear produced to tailored design, sizing, and branding specifications at our Sion, Mumbai facility.',
+      'MA Garments partners with wholesalers, retail chains, sportswear stores, and bulk buyers who require bottom-wear produced to agreed garment design, fabric, colour, and sizing specifications at our Sion, Mumbai facility.',
     heroImage: 'images/factory/fabric-cutting.jpg',
     heroAlt: 'Custom pattern cutting on 30-foot cutting table at MA Garments Sion Mumbai',
     heroWidth: 1264,
     heroHeight: 848,
     productIds: ['prod-001', 'prod-003', 'prod-004'],
-    contactProduct: 'Custom Garment Manufacturing',
+    contactProduct: 'Custom Requirement Garment Order',
     topic: 'Custom Garment Manufacturing Enquiry',
     highlightsTitle: 'What We Customise Across Bottom Wear',
     highlights: [
       {
         title: 'Product Types Supported',
-        text: "Custom production enquiries cover men's track pants, sports pants, joggers, and sports shorts."
+        text: "Custom production enquiries cover men's track pants, sports pants, joggers, and buyer-specified sports shorts."
       },
       {
         title: 'Specification-Driven Patterning',
         text: 'Discuss pocket style, straight vs cuffed bottom hem, drawstring finish, and custom grading ratios across M, L, XL, and XXL.'
       },
       {
-        title: 'Logo & Branding Options',
-        text: 'Incorporate buyer crests, logos, or brand markings based on mutually agreed order specifications.'
+        title: 'Fabric & Colour Selection',
+        text: 'Select from supported 4-Way stretch, Dyson dotted Lycra, NS parachute, or ribbed poly-lycra fabrics and available colourways.'
       },
       {
-        title: 'Honest Feasibility & Terms',
+        title: 'Honest Feasibility & Scope',
         text: 'We evaluate order quantity, fabric sourcing feasibility, and workshop capacity transparently before confirming any run.'
       }
     ],
@@ -41,14 +41,14 @@ module.exports = [
       {
         heading: 'Our 6-Step Custom Order Consultation Flow',
         body: [
-          'Step 1: Buyer shares product requirements or a reference design. Step 2: Size mix (M, L, XL, XXL), colours, fabric feel, and construction specs are discussed. Step 3: Custom logo and branding placement is reviewed.',
+          'Step 1: Buyer shares product requirements or a reference design. Step 2: Size mix (M, L, XL, XXL), colours, fabric feel, and construction specs are discussed. Step 3: Cut, pocket, waistband, and hem styling are aligned.',
           'Step 4: Order quantity and production feasibility are evaluated at our Sion factory. Step 5: Final order terms and timelines are confirmed in writing. Step 6: Cutting, stitching, quality check, and dispatch proceed as agreed.'
         ]
       }
     ],
     relatedLinks: [
       { label: 'Custom Track Pants', href: '/custom-track-pants' },
-      { label: 'Custom Logo Garments', href: '/custom-logo-garments' },
+      { label: 'Bulk Garment Manufacturer', href: '/bulk-garment-manufacturer' },
       { label: 'Garment Customisation Guide', href: '/garment-customisation-guide' },
       { label: 'Wholesale Order Process', href: '/wholesale-order-process' },
       { label: 'Garment Manufacturing Process', href: '/garment-manufacturing-process' }
@@ -56,7 +56,11 @@ module.exports = [
     faqs: [
       {
         q: 'What details should I send for a custom garment quote?',
-        a: 'Share a reference photo or garment sample, product type (track pants, sports pants, joggers, or shorts), approximate total quantity, preferred sizes (M, L, XL, XXL), and whether custom logo branding is required.'
+        a: 'Share a reference photo or garment sample, product type (track pants, sports pants, joggers, or shorts), approximate total quantity, preferred sizes (M, L, XL, XXL), and fabric/colour preferences.'
+      },
+      {
+        q: 'Which custom garment specifications does MA Garments support?',
+        a: 'MA Garments handles garment manufacturing requirements covering fabric options, colour assortments, pocket/hem styling, and M, L, XL, XXL sizing aligned with our Sion workshop capabilities.'
       }
     ]
   },
@@ -117,65 +121,6 @@ module.exports = [
       {
         q: 'How are bulk garment orders packed for outstation shipping?',
         a: 'Finished garments are polybagged individually, packed in dozen inner bundles, and sealed inside master corrugated cartons for transport parcel dispatch.'
-      }
-    ]
-  },
-  {
-    slug: '/custom-logo-garments',
-    fileName: 'custom-logo-garments.html',
-    activeNav: '/custom-garment-manufacturer',
-    breadcrumbName: 'Custom Logo Garments',
-    title: 'Custom Logo Track Pants & Sportswear Manufacturer | MA Garments Mumbai',
-    description:
-      'Add custom logos and brand crests to bulk track pants, sports pants & sports shorts manufactured by MA Garments in Sion, Mumbai.',
-    badge: 'Buyer Branding & Crests • Sion, Mumbai',
-    h1: 'Custom Logo Garments – Branded Track Pants, Sports Pants & Shorts',
-    intro:
-      'MA Garments supports sportswear labels, fitness centers, institutional buyers, and multi-brand retailers seeking custom logo placement on track pants, sports pants, joggers, and sports shorts produced at our Sion, Mumbai workshop.',
-    heroImage: 'images/products/4way-military/military-green/4way-military-green-pocket.png',
-    heroAlt: 'Custom pocket crest and logo detailing on track pants manufactured by MA Garments',
-    heroWidth: 1268,
-    heroHeight: 1240,
-    productIds: ['prod-002', 'prod-004', 'prod-005'],
-    contactProduct: 'Custom Logo Branding',
-    topic: 'Custom Logo & Branding Enquiry',
-    highlightsTitle: 'Branding & Placement Capabilities Shown on Our Floor',
-    highlights: [
-      {
-        title: 'Thigh & Pocket Crest Placement',
-        text: 'As demonstrated across our Military Camo, Dyson, NS Cargo, and Code Common collections, clean thigh crests and side pocket markings elevate retail shelf appeal.'
-      },
-      {
-        title: 'Consistent Placement Stencils',
-        text: 'Cut-piece marking prior to assembly helps keep badge and logo positioning uniform across M, L, XL, and XXL.'
-      },
-      {
-        title: 'Requirement-Based Method Selection',
-        text: 'Exact logo application approaches, artwork formatting, and applicable minimums are reviewed per order rather than fixed blindly.'
-      },
-      {
-        title: 'Custom Side Tabs & Waistband Details',
-        text: 'Discuss woven/seam tabs, contrast drawstrings, and packaging inserts aligned with your brand brief.'
-      }
-    ],
-    sections: [
-      {
-        heading: 'How to Prepare Your Logo Branding Enquiry',
-        body: [
-          'Share your high-resolution logo file or brand crest idea, desired placement position (left thigh, pocket edge, or back pocket), garment style, and estimated bulk quantity so our Sion desk can confirm feasibility and pricing.'
-        ]
-      }
-    ],
-    relatedLinks: [
-      { label: 'Custom Garment Manufacturer', href: '/custom-garment-manufacturer' },
-      { label: 'Custom Track Pants', href: '/custom-track-pants' },
-      { label: 'Garment Customisation Guide', href: '/garment-customisation-guide' },
-      { label: 'Sports Shorts Manufacturer', href: '/sports-shorts-manufacturer' }
-    ],
-    faqs: [
-      {
-        q: 'Can MA Garments manufacture track pants or shorts with my store or brand logo?',
-        a: 'Yes. Logo and branding customisation is available on bulk orders according to mutually confirmed design, placement, and quantity requirements.'
       }
     ]
   },
@@ -446,8 +391,8 @@ module.exports = [
         text: 'Review M, L, XL, XXL size distribution, shade choices, and verified fabric options.'
       },
       {
-        title: 'Step 3: Discuss Logo / Branding',
-        text: 'Clarify custom logo placement, side tab details, or standard unbranded wholesale finish.'
+        title: 'Step 3: Finalize Cut & Trim Styling',
+        text: 'Clarify pocket format (zipper, D-scoop, or cargo), hem style (cuffed or straight), and waistband finish.'
       },
       {
         title: 'Step 4–6: Feasibility, Terms & Production',
@@ -482,19 +427,19 @@ module.exports = [
     breadcrumbName: 'Garment Customisation Guide',
     title: 'Garment Customisation Guide for Bulk Track Pants Buyers | MA Garments',
     description:
-      'Prepare an effective custom track pants, sports pants or shorts manufacturing brief: fabric feel, pockets, hems, M-XXL size ratios & logo placement.',
+      'Prepare an effective custom track pants, sports pants or shorts manufacturing brief: fabric feel, pockets, hems, colours, and M-XXL size ratios.',
     badge: 'Buyer Planning Guide • MA Garments',
     h1: 'Garment Customisation Guide – Preparing Your Bulk Specification Brief',
     intro:
-      'Clear specifications help avoid sampling delays and miscommunication. Use this checklist when briefing MA Garments for custom track pants, sports pants, or sports shorts production.',
+      'Clear specifications help avoid sampling delays and miscommunication. Use this checklist when briefing MA Garments for requirement-based track pants, sports pants, or sports shorts production (covering garment specs, fabrics, colours, and sizes M–XXL).',
     heroImage: 'images/products/Dyson/light-grey/dyson-light-grey-pocket.png',
-    heroAlt: 'Close-up pocket zipper and crest badge customisation detail at MA Garments',
+    heroAlt: 'Close-up pocket zipper and tailored stitch detail at MA Garments',
     heroWidth: 1268,
     heroHeight: 1240,
     productIds: [],
-    contactProduct: 'Custom Garment Manufacturing',
+    contactProduct: 'Custom Requirement Garment Order',
     topic: 'Customisation Brief Submission',
-    highlightsTitle: 'Five Decisions to Finalize Before Production Sampling',
+    highlightsTitle: 'Four Specification Decisions Before Production Sampling',
     highlights: [
       {
         title: '1. Silhouette & Hem Style',
@@ -509,21 +454,22 @@ module.exports = [
         text: 'Select inner vs contrast drawstrings, eyelet trims, or ruched gathered waistbands.'
       },
       {
-        title: '4. Logo Placement & M–XXL Ratio',
-        text: 'Clarify buyer logo position and share your preferred split across M, L, XL, and XXL.'
+        title: '4. Fabric, Colourway & M–XXL Ratio',
+        text: 'Clarify fabric weight preference, target colour shades, and desired size split across M, L, XL, and XXL.'
       }
     ],
     sections: [
       {
-        heading: 'Share Visual References Directly on WhatsApp',
+        heading: 'Scope of Customisation at MA Garments',
         body: [
-          'If you already have a physical bestseller or inspiration photo, send clear front, waist, pocket, and ankle pictures directly to our WhatsApp desk along with your target quantity.'
+          'Our workshop focuses strictly on garment manufacturing specifications—style cut, fabric selection, colour assortment, pocket/waistband build, and M–XXL sizing.',
+          'If you already have a physical bestseller or inspiration photo for your garment cut, send clear front, waist, pocket, and ankle pictures directly to our WhatsApp desk along with your target quantity.'
         ]
       }
     ],
     relatedLinks: [
       { label: 'Custom Garment Manufacturer', href: '/custom-garment-manufacturer' },
-      { label: 'Custom Logo Garments', href: '/custom-logo-garments' },
+      { label: 'Bulk Garment Manufacturer', href: '/bulk-garment-manufacturer' },
       { label: 'Custom Track Pants', href: '/custom-track-pants' },
       { label: 'Resources Hub', href: '/resources' }
     ],
@@ -541,11 +487,11 @@ module.exports = [
     breadcrumbName: 'Manufacturing FAQ',
     title: 'Garment Manufacturing & Wholesale Track Pants FAQ | MA Garments Mumbai',
     description:
-      'Frequently asked questions about MA Garments Sion Mumbai factory: products manufactured, sizes M-XXL, MOQ terms, custom logo orders & Pan-India shipping.',
+      'Frequently asked questions about MA Garments Sion Mumbai factory: products manufactured, sizes M-XXL, MOQ terms, requirement-based orders & Pan-India supply.',
     badge: 'B2B Knowledge Base • Sion, Mumbai',
     h1: 'Garment Manufacturing & Wholesale Orders – Frequently Asked Questions',
     intro:
-      'Direct answers to the most common commercial, sizing, customisation, and logistics questions asked by garment wholesalers, retailers, distributors, and sportswear brands contacting our Sion, Mumbai factory.',
+      'Direct answers to the most common commercial, sizing, specification, and logistics questions asked by garment wholesalers, retailers, and bulk buyers contacting our Sion, Mumbai factory.',
     heroImage: 'images/factory/hero-workshop.jpg',
     heroAlt: 'MA Garments manufacturing workshop in Sion Mumbai',
     heroWidth: 1376,
@@ -604,12 +550,12 @@ module.exports = [
         a: 'Yes. Alongside our five core track pant and cargo jogger lines, we accept bulk and custom enquiries for men\'s sports pants and sports shorts.'
       },
       {
-        q: 'Can you add a buyer\'s custom logo or brand emblem?',
-        a: 'Yes, custom logo and branding requests can be discussed with our factory team based on order specifications and quantity feasibility.'
+        q: 'What types of requirement-based manufacturing enquiries can buyers discuss?',
+        a: 'MA Garments focuses strictly on garment manufacturing—cutting, stitching, fabric sourcing, colour assortments, and sizes M, L, XL, and XXL tailored to agreed garment specifications.'
       },
       {
         q: 'What is your minimum order quantity (MOQ)?',
-        a: 'Our existing standard wholesale pack listings state a 100-piece minimum order. MOQ and commercial terms for custom styles or custom logo runs are confirmed directly upon enquiry.'
+        a: 'Our existing standard wholesale pack listings state a 100-piece minimum order. MOQ and commercial terms for custom-specification bulk runs are confirmed directly upon enquiry.'
       },
       {
         q: 'Do you provide measurement charts in inches or centimeters?',

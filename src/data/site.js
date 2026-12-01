@@ -60,23 +60,33 @@ const NAV_DROPDOWNS = {
     { label: 'Sports Shorts Manufacturer', href: '/sports-shorts-manufacturer', desc: 'Bulk & custom sports shorts on enquiry' },
     { label: "Men's Track Pants", href: '/mens-track-pants', desc: 'Wholesale assortment in M, L, XL, XXL' },
     { label: 'Wholesale Track Pants', href: '/wholesale-track-pants', desc: 'Direct factory carton supply' },
-    { label: 'Custom Track Pants', href: '/custom-track-pants', desc: 'Custom fabric, ratio & branding orders' },
+    { label: 'Custom Track Pants', href: '/custom-track-pants', desc: 'Custom fabric, colour & M–XXL ratio orders' },
     { label: 'Gym Track Pants', href: '/gym-track-pants', desc: '360° 4-way stretch athletic wear' },
     { label: 'Joggers Manufacturer', href: '/joggers-manufacturer', desc: 'NS parachute cargo & slim joggers' }
   ],
   manufacturing: [
-    { label: 'Custom Garment Manufacturing', href: '/custom-garment-manufacturer', desc: 'Made to buyer specifications' },
+    { label: 'Custom Garment Manufacturing', href: '/custom-garment-manufacturer', desc: 'Made to buyer garment specifications' },
     { label: 'Bulk Garment Manufacturing', href: '/bulk-garment-manufacturer', desc: 'Direct Sion factory production runs' },
-    { label: 'Custom Logo Garments', href: '/custom-logo-garments', desc: 'Brand crest & logo customisation' },
-    { label: 'Wholesale Sportswear', href: '/wholesale-sportswear', desc: 'B2B supply for stores & brands' },
+    { label: 'Wholesale Sportswear', href: '/wholesale-sportswear', desc: 'B2B supply for stores & distributors' },
     { label: 'Manufacturing Process', href: '/garment-manufacturing-process', desc: '6-stage Sion workshop workflow' },
     { label: 'Quality Control Standards', href: '/quality-control', desc: '100% piece seam & elastic inspection' }
+  ],
+  locations: [
+    { label: 'All Locations Served Hub', href: '/locations', desc: 'Maharashtra, Gujarat & Pan-India supply' },
+    { label: 'Mumbai (Sion Factory)', href: '/garment-manufacturer-mumbai', desc: 'Primary manufacturing unit & local wholesale' },
+    { label: 'Thane', href: '/garment-manufacturer-thane', desc: 'Direct Mumbai-metro wholesale supply' },
+    { label: 'Navi Mumbai', href: '/garment-manufacturer-navi-mumbai', desc: 'Supply across Vashi, Nerul, Panvel & markets' },
+    { label: 'Pune', href: '/garment-manufacturer-pune', desc: 'Bulk track pants & sportswear for Pune buyers' },
+    { label: 'Nashik', href: '/garment-manufacturer-nashik', desc: 'Wholesale bottom wear for North Maharashtra' },
+    { label: 'Nagpur', href: '/garment-manufacturer-nagpur', desc: 'Vidarbha bulk wholesale supply from Mumbai' },
+    { label: 'Latur', href: '/garment-manufacturer-latur', desc: 'Marathwada retail & wholesale replenishment' },
+    { label: 'Aurangabad (Chh. Sambhajinagar)', href: '/garment-manufacturer-aurangabad', desc: 'Bulk supply for Aurangabad retail markets' }
   ],
   resources: [
     { label: 'Resources & Guides Hub', href: '/resources', desc: 'All buyer & manufacturing documentation' },
     { label: 'Sion Mumbai Garment Factory', href: '/garment-factory-mumbai', desc: 'Machinery, team & factory visits' },
     { label: 'Wholesale Order Process', href: '/wholesale-order-process', desc: 'How to submit specs & place bulk orders' },
-    { label: 'Garment Customisation Guide', href: '/garment-customisation-guide', desc: 'Preparing specs & branding requirements' },
+    { label: 'Garment Customisation Guide', href: '/garment-customisation-guide', desc: 'Preparing garment, fabric, colour & size specs' },
     { label: 'Manufacturing FAQ', href: '/garment-manufacturing-faq', desc: 'Answers for wholesalers & bulk buyers' }
   ]
 };
