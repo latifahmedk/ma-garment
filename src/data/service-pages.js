@@ -401,9 +401,9 @@ module.exports = [
     ],
     sections: [
       {
-        heading: 'Payments, GST Invoicing & Sample Terms',
+        heading: 'Order Confirmation & Sample Review',
         body: [
-          'Commercial transactions support direct RTGS/NEFT bank transfers with compliant GST invoicing. Physical swatches and sample garments can be arranged upon buyer enquiry so you can verify hand-feel and stretch firsthand.'
+          'Commercial terms including sample arrangements, order schedules, payment mode, and dispatch coordination are discussed and confirmed directly during your wholesale enquiry. Physical swatches and sample garments can be coordinated upon buyer request so you can verify hand-feel and stretch firsthand.'
         ]
       }
     ],

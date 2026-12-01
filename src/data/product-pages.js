@@ -304,7 +304,7 @@ module.exports = [
       },
       {
         title: 'Mumbai & Pan-India Transport Dispatch',
-        text: 'Same-day local delivery across Mumbai markets and regular parcel booking via Dadar, Kurla, and Bhiwandi transport carriers.'
+        text: 'Direct Mumbai dispatch coordination and interstate parcel transport arranged with buyers upon wholesale order confirmation.'
       }
     ],
     sections: [

@@ -286,7 +286,7 @@ describe('5. Pan-India SEO Expansion Integrity (Titles, Canonicals, Schemas, Lin
   const htmlFiles = fs.readdirSync(process.cwd()).filter((f) => f.endsWith('.html'));
 
   it('Sitemap references all root HTML pages using canonical https://www.magarments.in clean URLs', () => {
-    assert.ok(sitemapLocs.length >= 40, `Expected >= 40 URLs in sitemap, got ${sitemapLocs.length}`);
+    assert.ok(sitemapLocs.length >= 47, `Expected >= 47 URLs in sitemap, got ${sitemapLocs.length}`);
     assert.ok(!fs.existsSync('custom-logo-garments.html'), 'custom-logo-garments.html must be removed');
     for (const loc of sitemapLocs) {
       assert.ok(loc.startsWith('https://www.magarments.in/'), `Non-canonical loc: ${loc}`);

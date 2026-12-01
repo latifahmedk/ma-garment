@@ -825,7 +825,7 @@ function buildLocationsHubPage() {
         <span class="inline-flex items-center px-3 py-1 rounded-full bg-blue-50 border border-blue-200 text-blue-800 text-xs font-semibold">Sion, Mumbai Factory • Wholesale Supply Across India</span>
         <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 tracking-tight">Locations We Serve From Our Mumbai Garment Factory</h1>
         <p class="text-slate-600 text-base sm:text-lg max-w-3xl leading-relaxed">
-          All cutting, stitching, finishing, and quality checks are carried out at MA Garments' workshop in <strong>Sion, Mumbai</strong>. We supply wholesale dealers, clothing stores, and bulk buyers across Maharashtra, Gujarat, neighboring states, and major Indian commercial hubs.
+          All cutting, stitching, finishing, and quality checks are carried out at MA Garments' workshop in <strong>Sion, Mumbai</strong>. We supply wholesale dealers, clothing stores, and bulk buyers across Maharashtra, Gujarat, Madhya Pradesh, Telangana, Delhi NCR, Bengaluru, Chennai, Goa, and India.
         </p>
       </div>
     </section>
@@ -994,7 +994,41 @@ function buildLocationsHubPage() {
           </div>
         </div>
 
-        <!-- 4. Goa, Karnataka & Other States -->
+        <!-- 4. Delhi NCR, South India (Bengaluru & Chennai), Goa & Other States -->
+        <div class="space-y-4">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 border-b border-slate-200 pb-3">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-wider text-blue-700">Pan-India Metro Hubs</span>
+              <h2 class="text-2xl font-extrabold text-slate-900 mt-0.5">Delhi NCR, Bengaluru &amp; Chennai</h2>
+            </div>
+            <span class="text-xs text-slate-500">All orders manufactured at Sion, Mumbai</span>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+            <a href="/garment-manufacturer-delhi-ncr" class="p-5 rounded-xl border border-slate-200 bg-slate-50/70 hover:border-blue-400 transition-all space-y-1.5">
+              <span class="text-[11px] font-bold uppercase tracking-wider text-blue-700">Delhi • Noida • Gurugram</span>
+              <h3 class="text-base font-bold text-slate-900">Delhi NCR Hub</h3>
+              <p class="text-xs text-slate-600">Bulk 220 GSM &amp; 200 GSM track pants, joggers &amp; sports pants for Gandhi Nagar, Tank Road, Noida &amp; Gurugram retailers.</p>
+              <span class="text-xs font-semibold text-blue-700 block pt-1">View Delhi NCR Page →</span>
+            </a>
+
+            <a href="/garment-manufacturer-bengaluru" class="p-5 rounded-xl border border-slate-200 bg-slate-50/70 hover:border-blue-400 transition-all space-y-1.5">
+              <span class="text-[11px] font-bold uppercase tracking-wider text-blue-700">Karnataka</span>
+              <h3 class="text-base font-bold text-slate-900">Bengaluru</h3>
+              <p class="text-xs text-slate-600">Dyson dotted, 4-Way stretch &amp; Code Common track pants for Chickpet wholesalers &amp; activewear stores (Belgaum &amp; Hubli on enquiry).</p>
+              <span class="text-xs font-semibold text-blue-700 block pt-1">View Bengaluru Page →</span>
+            </a>
+
+            <a href="/garment-manufacturer-chennai" class="p-5 rounded-xl border border-slate-200 bg-slate-50/70 hover:border-blue-400 transition-all space-y-1.5">
+              <span class="text-[11px] font-bold uppercase tracking-wider text-blue-700">Tamil Nadu</span>
+              <h3 class="text-base font-bold text-slate-900">Chennai</h3>
+              <p class="text-xs text-slate-600">Breathable 200 GSM NS parachute joggers, Dyson track pants &amp; enquiry-based sports shorts (Coimbatore orders supported on enquiry).</p>
+              <span class="text-xs font-semibold text-blue-700 block pt-1">View Chennai Page →</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- 5. Goa, Karnataka & Tamil Nadu Districts & Other States -->
         <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
           <div class="p-6 rounded-2xl border border-slate-200 bg-slate-50/70 space-y-3 flex flex-col justify-between">
             <div class="space-y-2">
@@ -1007,18 +1041,18 @@ function buildLocationsHubPage() {
 
           <div class="p-6 rounded-2xl border border-slate-200 bg-slate-50/70 space-y-3 flex flex-col justify-between">
             <div class="space-y-2">
-              <span class="text-xs font-bold uppercase tracking-wider text-blue-700">Southern Neighbour</span>
-              <h2 class="text-xl font-bold text-slate-900">Karnataka</h2>
-              <p class="text-xs text-slate-600 leading-relaxed">Accepting wholesale &amp; distributor enquiries across <strong>Belgaum (Belagavi), Bengaluru &amp; Hubli</strong> for 200–220 GSM M–XXL track pants &amp; sportswear cartons.</p>
+              <span class="text-xs font-bold uppercase tracking-wider text-blue-700">Regional South Districts</span>
+              <h2 class="text-xl font-bold text-slate-900">Belgaum &amp; Coimbatore</h2>
+              <p class="text-xs text-slate-600 leading-relaxed">Regional wholesale &amp; distributor enquiries supported from Sion, Mumbai across <strong>Belgaum (Belagavi), Hubli &amp; Coimbatore</strong> alongside Bengaluru &amp; Chennai.</p>
             </div>
-            <a href="/contact?city=Bengaluru%20%2F%20Belgaum%2C%20Karnataka&topic=Karnataka%20Wholesale%20Enquiry" class="text-xs font-semibold text-blue-700 hover:underline pt-2">Enquire From Karnataka →</a>
+            <a href="/contact?city=Belgaum%20%2F%20Coimbatore&topic=Regional%20South%20India%20Enquiry" class="text-xs font-semibold text-blue-700 hover:underline pt-2">Enquire Regional Dispatch →</a>
           </div>
 
           <div class="p-6 rounded-2xl border border-slate-200 bg-slate-50/70 space-y-3 flex flex-col justify-between">
             <div class="space-y-2">
-              <span class="text-xs font-bold uppercase tracking-wider text-blue-700">Pan-India Expansion</span>
+              <span class="text-xs font-bold uppercase tracking-wider text-blue-700">Pan-India Supply</span>
               <h2 class="text-xl font-bold text-slate-900">Other States Across India</h2>
-              <p class="text-xs text-slate-600 leading-relaxed">Wholesalers &amp; clothing stores in Delhi NCR, Rajasthan, Uttar Pradesh, Tamil Nadu, West Bengal, Kerala, and Andhra Pradesh can order directly from Sion, Mumbai.</p>
+              <p class="text-xs text-slate-600 leading-relaxed">Wholesalers &amp; clothing stores in Rajasthan, Uttar Pradesh, Punjab, West Bengal, Kerala, and Andhra Pradesh can order directly from Sion, Mumbai.</p>
             </div>
             <a href="/contact?topic=Pan-India%20Wholesale%20Enquiry" class="text-xs font-semibold text-blue-700 hover:underline pt-2">Submit Pan-India Enquiry →</a>
           </div>
@@ -1050,7 +1084,7 @@ ${renderCTASection({
   return wrapPage({
     title: 'Locations We Serve | Wholesale Garment Supply From Mumbai – MA Garments',
     description:
-      'MA Garments manufactures track pants and sportswear in Sion, Mumbai and supplies wholesale buyers across Maharashtra, Gujarat, neighboring states, and India.',
+      'MA Garments manufactures track pants and sportswear in Sion, Mumbai and supplies wholesale buyers across Maharashtra, Gujarat, Delhi NCR, Bengaluru, Chennai & India.',
     canonicalPath: '/locations',
     activeNav: '/locations',
     breadcrumbs: [
