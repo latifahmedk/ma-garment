@@ -279,3 +279,85 @@ describe('4. Mobile Responsiveness & Viewport Optimization', () => {
     assert.ok(css.includes('#mobile-menu'), 'responsive.css must style mobile-menu');
   });
 });
+
+describe('5. Pan-India SEO Expansion Integrity (Titles, Canonicals, Schemas, Links & WebP)', () => {
+  const sitemapXml = fs.readFileSync('sitemap.xml', 'utf8');
+  const sitemapLocs = [...sitemapXml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1].trim());
+  const htmlFiles = fs.readdirSync(process.cwd()).filter((f) => f.endsWith('.html'));
+
+  it('Sitemap references all root HTML pages using canonical https://www.magarments.in clean URLs', () => {
+    assert.ok(sitemapLocs.length >= 24, `Expected >= 24 URLs in sitemap, got ${sitemapLocs.length}`);
+    for (const loc of sitemapLocs) {
+      assert.ok(loc.startsWith('https://www.magarments.in/'), `Non-canonical loc: ${loc}`);
+      assert.ok(!loc.endsWith('.html'), `Clean URL required in sitemap: ${loc}`);
+      const slug = loc.replace('https://www.magarments.in', '');
+      const expectedFile = slug === '/' ? 'index.html' : `${slug.slice(1)}.html`;
+      assert.ok(fs.existsSync(expectedFile), `Sitemap target missing on disk: ${expectedFile}`);
+    }
+  });
+
+  it('Every generated HTML page has unique title, unique description, single H1, valid JSON-LD, WebP sources & zero broken links', () => {
+    const titles = new Set();
+    const descriptions = new Set();
+
+    for (const file of htmlFiles) {
+      const html = fs.readFileSync(file, 'utf8');
+
+      // Title & description uniqueness
+      const titleMatch = html.match(/<title>([\s\S]*?)<\/title>/i);
+      assert.ok(titleMatch, `${file} missing <title>`);
+      const title = titleMatch[1].trim();
+      assert.ok(!titles.has(title), `Duplicate title in ${file}: ${title}`);
+      titles.add(title);
+
+      const descMatch = html.match(/<meta\s+name=["']description["']\s+content=["']([\s\S]*?)["']/i);
+      assert.ok(descMatch, `${file} missing meta description`);
+      const desc = descMatch[1].trim();
+      assert.ok(!descriptions.has(desc), `Duplicate description in ${file}`);
+      descriptions.add(desc);
+
+      // Single H1
+      const h1s = [...html.matchAll(/<h1[^>]*>([\s\S]*?)<\/h1>/gi)];
+      assert.strictEqual(h1s.length, 1, `${file} must have exactly 1 <h1>, found ${h1s.length}`);
+
+      // Canonical matches og:url
+      const canMatch = html.match(/<link\s+rel=["']canonical["']\s+href=["']([^"']+)["']/i);
+      const ogMatch = html.match(/<meta\s+property=["']og:url["']\s+content=["']([^"']+)["']/i);
+      assert.ok(canMatch && ogMatch, `${file} missing canonical or og:url`);
+      assert.strictEqual(canMatch[1], ogMatch[1], `${file} canonical and og:url must match`);
+      assert.ok(canMatch[1].startsWith('https://www.magarments.in/'), `${file} canonical must use www domain`);
+
+      // Responsive & viewport checks across ALL pages
+      assert.ok(html.includes('href="css/style.css"'), `${file} must link css/style.css`);
+      assert.ok(html.includes('href="css/responsive.css"'), `${file} must link css/responsive.css`);
+      assert.ok(html.includes('id="mobile-menu-btn"'), `${file} must include mobile menu button`);
+      assert.ok(html.includes('id="mobile-menu"'), `${file} must include mobile menu container`);
+
+      // JSON-LD parseability
+      const ldScripts = [...html.matchAll(/<script\s+type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi)];
+      assert.ok(ldScripts.length >= 2, `${file} should include Organization + WebSite schemas`);
+      for (const s of ldScripts) {
+        assert.doesNotThrow(() => JSON.parse(s[1]), `Invalid JSON-LD in ${file}`);
+      }
+
+      // Duplicate DOM ID check
+      const ids = [...html.matchAll(/\sid=["']([^"']+)["']/gi)].map((m) => m[1]);
+      assert.strictEqual(new Set(ids).size, ids.length, `Duplicate DOM IDs found in ${file}`);
+
+      // Internal page links check
+      const hrefs = [...html.matchAll(/href=["'](\/[^"'#?]*)(?:\?[^"']*)?["']/gi)].map((m) => m[1]);
+      for (const href of hrefs) {
+        const targetFile = href === '/' ? 'index.html' : `${href.slice(1)}.html`;
+        assert.ok(fs.existsSync(targetFile), `Broken internal link ${href} in ${file}`);
+      }
+
+      // Image & WebP source existence check
+      const assets = [
+        ...html.matchAll(/(?:src|srcset)=["']([^"'#?]+\.(?:png|jpg|jpeg|webp|svg))["']/gi)
+      ].map((m) => m[1]);
+      for (const asset of assets) {
+        assert.ok(fs.existsSync(asset), `Missing image asset ${asset} in ${file}`);
+      }
+    }
+  });
+});

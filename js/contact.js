@@ -16,6 +16,7 @@ document.addEventListener("DOMContentLoaded", function () {
   const resetBtn = document.getElementById("submit-another-btn");
 
   // 1. Populate product options dynamically
+  const urlParams = new URLSearchParams(window.location.search);
   if (productSelect && window.PRODUCTS_DATA) {
     // Keep first generic option
     window.PRODUCTS_DATA.forEach((prod) => {
@@ -25,21 +26,42 @@ document.addEventListener("DOMContentLoaded", function () {
       productSelect.appendChild(opt);
     });
 
+    // Add confirmed inquiry categories for product/service landing pages
+    ["Sports Shorts (Bulk / Custom Enquiry)", "Custom Garment Manufacturing", "Custom Logo Branding"].forEach((extraLabel) => {
+      const opt = document.createElement("option");
+      opt.value = extraLabel;
+      opt.textContent = extraLabel;
+      productSelect.appendChild(opt);
+    });
+
     // 2. Parse URL parameter (?product=...)
-    const urlParams = new URLSearchParams(window.location.search);
     const prefilledProduct = urlParams.get("product");
     if (prefilledProduct) {
       // Find matching option
       for (let i = 0; i < productSelect.options.length; i++) {
         if (
           productSelect.options[i].value.toLowerCase() ===
-          prefilledProduct.toLowerCase()
+          prefilledProduct.toLowerCase() ||
+          productSelect.options[i].value.toLowerCase().includes(prefilledProduct.toLowerCase())
         ) {
           productSelect.selectedIndex = i;
           break;
         }
       }
     }
+  }
+
+  // Prefill city / notes when linked from location or service pages
+  const prefilledCity = urlParams.get("city");
+  const cityInput = document.getElementById("cityState");
+  if (prefilledCity && cityInput && !cityInput.value) {
+    cityInput.value = prefilledCity;
+  }
+
+  const prefilledTopic = urlParams.get("topic");
+  const msgInput = document.getElementById("message");
+  if (prefilledTopic && msgInput && !msgInput.value) {
+    msgInput.value = `Enquiry regarding: ${prefilledTopic}`;
   }
 
   // 3. Form submission & validation

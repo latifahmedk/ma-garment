@@ -9,7 +9,7 @@ window.SITE_CONFIG = {
   tagline: "Track Pants Manufacturer & Wholesale Supplier in Mumbai",
   description:
     "Direct track pants manufacturing factory located in Sion, Mumbai. Supplying premium 4-way Lycra, cotton terry, dry-fit sports, and cargo joggers to wholesalers and retail clothes shop owners across India at authentic factory rates (Minimum order: 100 pieces).",
-  url: "https://magarments.in",
+  url: "https://www.magarments.in",
   logo: "images/logo.png",
   ogImage: "images/logo.png",
   factory: {
@@ -150,7 +150,7 @@ window.PRODUCTS_DATA = [
       "Water-repellent & sweat-wicking NS fabric",
       "Full 360-degree 4-way elasticity that holds shape after wash",
       "Dual deep zipper pockets capable of holding large smartphones securely",
-      "Factory-standard ratio: 1 M : 2 L : 1 XL (or custom buyer ratio)",
+      "Standard assorted sizes: M, L, XL, XXL (custom ratio available on bulk enquiry)",
     ],
   },
   {
@@ -220,7 +220,7 @@ window.PRODUCTS_DATA = [
       "Authentic military camouflage print in 3 high-moving colorways",
       "Full 360-degree 4-way elasticity that holds shape after wash",
       "Deep D-type open scoop pockets with precision MA Garments crest",
-      "Factory-standard ratio: 1 M : 2 L : 1 XL (or custom buyer ratio)",
+      "Standard assorted sizes: M, L, XL, XXL (custom ratio available on bulk enquiry)",
     ],
   },
   {
@@ -323,7 +323,7 @@ window.PRODUCTS_DATA = [
       "Distinctive Dyson micro-dotted textured fabric visible at all angles",
       "Full 360-degree 4-way elasticity that holds shape after wash",
       "Dual D-type scoop pockets with secondary zipper pocket & authentic badge",
-      "Factory-standard ratio: 1 M : 2 L : 1 XL (or custom buyer ratio)",
+      "Standard assorted sizes: M, L, XL, XXL (custom ratio available on bulk enquiry)",
     ],
   },
   {
@@ -429,7 +429,7 @@ window.PRODUCTS_DATA = [
       "Technical NS micro-stretch parachute fabric offering crisp texture and lightweight mobility",
       "Ruched gathered waistband with white contrast drawcord and cuffed jogger hems",
       "Dual slash welt pockets + dual mid-thigh cargo flap pockets on both sides with signature SPORTS 26 badge",
-      "Factory-standard ratio: 1 M : 2 L : 1 XL (or custom buyer ratio)",
+      "Standard assorted sizes: M, L, XL, XXL (custom ratio available on bulk enquiry)",
     ],
   },
   {
@@ -532,7 +532,7 @@ window.PRODUCTS_DATA = [
       "Distinctive horizontal micro-ribbed striated melange weave offering rich athletic texture",
       "Dual curved D-type scoop pockets with secondary horizontal coin zipper pocket & red XL side seam tab",
       "Signature crowned circular crest embroidery on thigh with authentic detailing",
-      "Factory-standard ratio: 1 M : 2 L : 1 XL (or custom buyer ratio)",
+      "Standard assorted sizes: M, L, XL, XXL (custom ratio available on bulk enquiry)",
     ],
   },
 ];
