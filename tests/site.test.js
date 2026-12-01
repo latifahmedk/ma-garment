@@ -286,7 +286,7 @@ describe('5. Pan-India SEO Expansion Integrity (Titles, Canonicals, Schemas, Lin
   const htmlFiles = fs.readdirSync(process.cwd()).filter((f) => f.endsWith('.html'));
 
   it('Sitemap references all root HTML pages using canonical https://www.magarments.in clean URLs', () => {
-    assert.ok(sitemapLocs.length >= 31, `Expected >= 31 URLs in sitemap, got ${sitemapLocs.length}`);
+    assert.ok(sitemapLocs.length >= 40, `Expected >= 40 URLs in sitemap, got ${sitemapLocs.length}`);
     assert.ok(!fs.existsSync('custom-logo-garments.html'), 'custom-logo-garments.html must be removed');
     for (const loc of sitemapLocs) {
       assert.ok(loc.startsWith('https://www.magarments.in/'), `Non-canonical loc: ${loc}`);
@@ -323,7 +323,7 @@ describe('5. Pan-India SEO Expansion Integrity (Titles, Canonicals, Schemas, Lin
       assert.ok(!titles.has(title), `Duplicate title in ${file}: ${title}`);
       titles.add(title);
 
-      const descMatch = html.match(/<meta\s+name=["']description["']\s+content=["']([\s\S]*?)["']/i);
+      const descMatch = html.match(/<meta\s+name="description"\s+content="([^"]*)"/i);
       assert.ok(descMatch, `${file} missing meta description`);
       const desc = descMatch[1].trim();
       assert.ok(!descriptions.has(desc), `Duplicate description in ${file}`);

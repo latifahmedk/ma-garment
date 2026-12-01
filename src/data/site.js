@@ -72,15 +72,15 @@ const NAV_DROPDOWNS = {
     { label: 'Quality Control Standards', href: '/quality-control', desc: '100% piece seam & elastic inspection' }
   ],
   locations: [
-    { label: 'All Locations Served Hub', href: '/locations', desc: 'Maharashtra, Gujarat & Pan-India supply' },
-    { label: 'Mumbai (Sion Factory)', href: '/garment-manufacturer-mumbai', desc: 'Primary manufacturing unit & local wholesale' },
-    { label: 'Thane', href: '/garment-manufacturer-thane', desc: 'Direct Mumbai-metro wholesale supply' },
-    { label: 'Navi Mumbai', href: '/garment-manufacturer-navi-mumbai', desc: 'Supply across Vashi, Nerul, Panvel & markets' },
-    { label: 'Pune', href: '/garment-manufacturer-pune', desc: 'Bulk track pants & sportswear for Pune buyers' },
-    { label: 'Nashik', href: '/garment-manufacturer-nashik', desc: 'Wholesale bottom wear for North Maharashtra' },
-    { label: 'Nagpur', href: '/garment-manufacturer-nagpur', desc: 'Vidarbha bulk wholesale supply from Mumbai' },
-    { label: 'Latur', href: '/garment-manufacturer-latur', desc: 'Marathwada retail & wholesale replenishment' },
-    { label: 'Aurangabad (Chh. Sambhajinagar)', href: '/garment-manufacturer-aurangabad', desc: 'Bulk supply for Aurangabad retail markets' }
+    { label: 'All Locations Served (By State)', href: '/locations', desc: 'Maharashtra, Gujarat, MP, Goa, Karnataka & Telangana' },
+    { label: 'Mumbai (Sion Factory HQ)', href: '/garment-manufacturer-mumbai', desc: 'Primary workshop & local wholesale supply' },
+    { label: 'Thane & Navi Mumbai', href: '/garment-manufacturer-thane', desc: 'MMR retail & wholesale supply from Sion' },
+    { label: 'Pune', href: '/garment-manufacturer-pune', desc: 'Track pants, joggers & sportswear for Pune' },
+    { label: 'Nashik, Nagpur & Aurangabad', href: '/garment-manufacturer-nagpur', desc: 'North, Central & Marathwada Maharashtra' },
+    { label: 'Surat & Vapi (Gujarat)', href: '/garment-manufacturer-surat', desc: 'South Gujarat wholesale bottom-wear supply' },
+    { label: 'Ahmedabad, Vadodara & Rajkot', href: '/garment-manufacturer-ahmedabad', desc: 'Central & Saurashtra Gujarat markets' },
+    { label: 'Indore & Bhopal (MP)', href: '/garment-manufacturer-indore', desc: 'Madhya Pradesh wholesale supply from Mumbai' },
+    { label: 'Hyderabad (Telangana)', href: '/garment-manufacturer-hyderabad', desc: 'Bulk track pants & activewear for Hyderabad' }
   ],
   resources: [
     { label: 'Resources & Guides Hub', href: '/resources', desc: 'All buyer & manufacturing documentation' },

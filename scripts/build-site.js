@@ -16,6 +16,7 @@ const {
 const productPages = require('../src/data/product-pages');
 const servicePages = require('../src/data/service-pages');
 const maharashtraLocations = require('../src/data/location-pages-mh');
+const phase3Locations = require('../src/data/location-pages-phase3');
 const { renderLandingPage } = require('../src/templates/landing-page');
 const { renderLocationPage } = require('../src/templates/location-page');
 
@@ -58,7 +59,12 @@ function buildSite() {
     writePage(locDef.fileName, locDef.slug, renderLocationPage(locDef, products));
   }
 
-  // 6. Generate clean XML Sitemap (no changefreq/priority)
+  // 6. Phase 3: Gujarat, Madhya Pradesh, Telangana & Kolhapur Location Pages (9)
+  for (const locDef of phase3Locations) {
+    writePage(locDef.fileName, locDef.slug, renderLocationPage(locDef, products));
+  }
+
+  // 7. Generate clean XML Sitemap (no changefreq/priority)
   const sitemapXml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${sitemapUrls
