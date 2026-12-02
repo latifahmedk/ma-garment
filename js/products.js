@@ -14,7 +14,7 @@
   const DETAIL_LABELS = [
     { key: "full", label: "Full Pant View", badge: "Full Silhouette" },
     { key: "waist", label: "Waist Detail", badge: "Waist & Elastic" },
-    { key: "pocket", label: "Pocket & Logo Detail", badge: "Pocket & Zipper" },
+    { key: "pocket", label: "Pocket Detail", badge: "Pocket & Zipper" },
     { key: "bottom", label: "Bottom Detail", badge: "Ankle & Hem" },
   ];
 
@@ -27,6 +27,14 @@
   // Selected filters for catalogue page
   let selectedCategory = "All Products";
   let searchQuery = "";
+
+  /**
+   * Convert raster asset path (.png/.jpg/.jpeg) to its generated .webp counterpart
+   */
+  function toWebp(assetPath) {
+    if (!assetPath) return "";
+    return assetPath.replace(/\.(png|jpe?g)$/i, ".webp");
+  }
 
   /**
    * Safe getter for standard sizes array
@@ -97,8 +105,12 @@ Please send me wholesale bulk price per piece and sample terms.`;
         <div>
           <div class="card-image-wrap relative aspect-square w-full bg-slate-100 overflow-hidden cursor-pointer" data-action="open-details">
             <img
-              src="${initialImg}"
+              src="${toWebp(initialImg)}"
+              data-fallback="${initialImg}"
+              onerror="if(this.dataset.fallback && this.src !== this.dataset.fallback){this.onerror=null;this.src=this.dataset.fallback;}"
               alt="${product.name} - ${defaultColor.name} - Wholesale Track Pants Manufacturer Mumbai"
+              width="1268"
+              height="1240"
               class="card-img w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
               ${priority ? "" : 'loading="lazy"'}
             />
@@ -161,7 +173,7 @@ Please send me wholesale bulk price per piece and sample terms.`;
             <!-- Sizes and MOQ Box -->
             <div class="pt-2 border-t border-slate-100 space-y-1.5">
               <div class="flex items-center justify-between text-xs text-slate-600">
-                <span className="font-medium text-slate-500">Sizes:</span>
+                <span class="font-medium text-slate-500">Sizes:</span>
                 <span class="font-semibold text-slate-800">${sizes}</span>
               </div>
 
@@ -231,7 +243,8 @@ Please send me wholesale bulk price per piece and sample terms.`;
         // Update main image in card
         const cardImg = card.querySelector(".card-img");
         if (cardImg && color.images?.full) {
-          cardImg.src = color.images.full;
+          cardImg.dataset.fallback = color.images.full;
+          cardImg.src = toWebp(color.images.full);
           cardImg.alt = `${prod.name} - ${color.name} - Wholesale Track Pants Manufacturer Mumbai`;
         }
 
@@ -264,7 +277,7 @@ Please send me wholesale bulk price per piece and sample terms.`;
         const color = prod.colors[colorIdx];
         if (color?.images?.full) {
           const img = new Image();
-          img.src = color.images.full;
+          img.src = toWebp(color.images.full);
         }
       });
     });
@@ -426,7 +439,14 @@ Please send me wholesale bulk price per piece and sample terms.`;
     // Main image
     const mainImg = document.getElementById("modal-main-img");
     if (mainImg) {
-      mainImg.src = activeItem.src;
+      mainImg.dataset.fallback = activeItem.src;
+      mainImg.onerror = function () {
+        if (this.dataset.fallback && this.src !== this.dataset.fallback) {
+          this.onerror = null;
+          this.src = this.dataset.fallback;
+        }
+      };
+      mainImg.src = toWebp(activeItem.src);
       mainImg.alt = `${currentModalProduct.name} - ${color.name} - ${activeItem.label}`;
     }
 
@@ -466,7 +486,7 @@ Please send me wholesale bulk price per piece and sample terms.`;
               aria-pressed="${isActive}"
             >
               <div class="relative aspect-square w-full bg-slate-100 overflow-hidden">
-                <img src="${item.src}" alt="${color.name} ${item.label}" class="w-full h-full object-cover" />
+                <img src="${toWebp(item.src)}" data-fallback="${item.src}" onerror="if(this.dataset.fallback && this.src !== this.dataset.fallback){this.onerror=null;this.src=this.dataset.fallback;}" alt="${color.name} ${item.label}" width="300" height="300" class="w-full h-full object-cover" />
                 <span class="absolute top-1 left-1 text-[9px] font-bold px-1.5 py-0.5 rounded ${
                   isActive ? "bg-blue-600 text-white" : "bg-slate-900/80 text-white"
                 }">${idx + 1}</span>
@@ -683,7 +703,14 @@ Please send me wholesale bulk price per piece and sample terms.`;
 
     const lbImg = document.getElementById("lightbox-main-img");
     if (lbImg) {
-      lbImg.src = activeItem.src;
+      lbImg.dataset.fallback = activeItem.src;
+      lbImg.onerror = function () {
+        if (this.dataset.fallback && this.src !== this.dataset.fallback) {
+          this.onerror = null;
+          this.src = this.dataset.fallback;
+        }
+      };
+      lbImg.src = toWebp(activeItem.src);
       lbImg.alt = `${currentModalProduct.name} - ${color.name} - ${activeItem.label}`;
     }
 
@@ -705,7 +732,7 @@ Please send me wholesale bulk price per piece and sample terms.`;
               aria-label="View ${thumb.label}"
               aria-pressed="${isActive}"
             >
-              <img src="${thumb.src}" alt="${thumb.label}" class="w-full h-full object-cover" />
+              <img src="${toWebp(thumb.src)}" data-fallback="${thumb.src}" onerror="if(this.dataset.fallback && this.src !== this.dataset.fallback){this.onerror=null;this.src=this.dataset.fallback;}" alt="${thumb.label}" width="64" height="64" class="w-full h-full object-cover" />
               <span class="absolute bottom-0 inset-x-0 bg-slate-950/80 text-[9px] text-white text-center py-0.5 truncate px-0.5">
                 ${thumb.badge}
               </span>

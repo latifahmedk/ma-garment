@@ -93,6 +93,7 @@ describe('2. Product Data & Wholesale Catalogue Tests', () => {
     assert.strictEqual(siteConfig.contact.phoneCall, '+919326174220');
     assert.strictEqual(siteConfig.contact.whatsappNumber, '919326174220');
     assert.strictEqual(siteConfig.contact.email, 'magarments968@gmail.com');
+    assert.strictEqual(siteConfig.factory.establishedYear, '1986');
   });
 
   it('All 5 wholesale track pant products are present', () => {
@@ -277,5 +278,109 @@ describe('4. Mobile Responsiveness & Viewport Optimization', () => {
     assert.ok(css.includes('max-width: 100%'), 'responsive.css must contain max-width: 100%');
     assert.ok(css.includes('@media (max-width: 767px)'), 'responsive.css must contain mobile media query');
     assert.ok(css.includes('#mobile-menu'), 'responsive.css must style mobile-menu');
+  });
+});
+
+describe('5. Pan-India SEO Expansion Integrity (Titles, Canonicals, Schemas, Links & WebP)', () => {
+  const sitemapXml = fs.readFileSync('sitemap.xml', 'utf8');
+  const sitemapLocs = [...sitemapXml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1].trim());
+  const htmlFiles = fs.readdirSync(process.cwd()).filter((f) => f.endsWith('.html'));
+
+  it('Sitemap references all root HTML pages using canonical https://www.magarments.in clean URLs', () => {
+    assert.ok(sitemapLocs.length >= 47, `Expected >= 47 URLs in sitemap, got ${sitemapLocs.length}`);
+    assert.ok(!fs.existsSync('custom-logo-garments.html'), 'custom-logo-garments.html must be removed');
+    for (const loc of sitemapLocs) {
+      assert.ok(loc.startsWith('https://www.magarments.in/'), `Non-canonical loc: ${loc}`);
+      assert.ok(!loc.endsWith('.html'), `Clean URL required in sitemap: ${loc}`);
+      const slug = loc.replace('https://www.magarments.in', '');
+      const expectedFile = slug === '/' ? 'index.html' : `${slug.slice(1)}.html`;
+      assert.ok(fs.existsSync(expectedFile), `Sitemap target missing on disk: ${expectedFile}`);
+    }
+  });
+
+  it('Website excludes unsupported logo printing, embroidery, and custom branding service claims', () => {
+    const checkFiles = [...htmlFiles, 'js/products-data.js', 'js/products.js', 'js/contact.js', 'js/main.js'];
+    for (const f of checkFiles) {
+      const content = fs.readFileSync(f, 'utf8');
+      assert.doesNotMatch(
+        content,
+        /\b(dtf|screen printing|heat-transfer|embroidery|logo branding|custom-logo-garments|custom branding|gym-branded|cotton terry|dry-fit)\b/i,
+        `Unsupported printing/branding/fabric claim found in ${f}`
+      );
+    }
+  });
+
+  it('Every generated HTML page has unique title, unique description, single H1, valid JSON-LD, WebP sources & zero broken links', () => {
+    const titles = new Set();
+    const descriptions = new Set();
+
+    for (const file of htmlFiles) {
+      const html = fs.readFileSync(file, 'utf8');
+
+      // Title & description uniqueness
+      const titleMatch = html.match(/<title>([\s\S]*?)<\/title>/i);
+      assert.ok(titleMatch, `${file} missing <title>`);
+      const title = titleMatch[1].trim();
+      assert.ok(!titles.has(title), `Duplicate title in ${file}: ${title}`);
+      titles.add(title);
+
+      const descMatch = html.match(/<meta\s+name="description"\s+content="([^"]*)"/i);
+      assert.ok(descMatch, `${file} missing meta description`);
+      const desc = descMatch[1].trim();
+      assert.ok(!descriptions.has(desc), `Duplicate description in ${file}`);
+      descriptions.add(desc);
+
+      // Single H1 & clean heading hierarchy inside <main>
+      const h1s = [...html.matchAll(/<h1[^>]*>([\s\S]*?)<\/h1>/gi)];
+      assert.strictEqual(h1s.length, 1, `${file} must have exactly 1 <h1>, found ${h1s.length}`);
+      const mainMatch = html.match(/<main[^>]*>([\s\S]*?)<\/main>/i);
+      const headings = [...(mainMatch ? mainMatch[1] : html).matchAll(/<h([1-6])[^>]*>/gi)].map((m) => Number(m[1]));
+      for (let i = 1; i < headings.length; i++) {
+        assert.ok(headings[i] - headings[i - 1] <= 1, `Heading level skip h${headings[i - 1]} -> h${headings[i]} in ${file}`);
+      }
+
+      // Canonical matches og:url
+      const canMatch = html.match(/<link\s+rel=["']canonical["']\s+href=["']([^"']+)["']/i);
+      const ogMatch = html.match(/<meta\s+property=["']og:url["']\s+content=["']([^"']+)["']/i);
+      assert.ok(canMatch && ogMatch, `${file} missing canonical or og:url`);
+      assert.strictEqual(canMatch[1], ogMatch[1], `${file} canonical and og:url must match`);
+      assert.ok(canMatch[1].startsWith('https://www.magarments.in/'), `${file} canonical must use www domain`);
+
+      // Responsive & viewport checks across ALL pages
+      assert.ok(html.includes('href="css/style.css"'), `${file} must link css/style.css`);
+      assert.ok(html.includes('href="css/responsive.css"'), `${file} must link css/responsive.css`);
+      assert.ok(html.includes('id="mobile-menu-btn"'), `${file} must include mobile menu button`);
+      assert.ok(html.includes('id="mobile-menu"'), `${file} must include mobile menu container`);
+
+      // JSON-LD parseability
+      const ldScripts = [...html.matchAll(/<script\s+type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi)];
+      assert.ok(ldScripts.length >= 2, `${file} should include Organization + WebSite schemas`);
+      for (const s of ldScripts) {
+        const parsed = JSON.parse(s[1]);
+        assert.ok(parsed, `Invalid JSON-LD in ${file}`);
+        if (Array.isArray(parsed['@type']) && parsed['@type'].includes('Manufacturer')) {
+          assert.strictEqual(parsed.foundingDate, '1986', `${file} Manufacturer schema foundingDate must be 1986`);
+        }
+      }
+
+      // Duplicate DOM ID check
+      const ids = [...html.matchAll(/\sid=["']([^"']+)["']/gi)].map((m) => m[1]);
+      assert.strictEqual(new Set(ids).size, ids.length, `Duplicate DOM IDs found in ${file}`);
+
+      // Internal page links check
+      const hrefs = [...html.matchAll(/href=["'](\/[^"'#?]*)(?:\?[^"']*)?["']/gi)].map((m) => m[1]);
+      for (const href of hrefs) {
+        const targetFile = href === '/' ? 'index.html' : `${href.slice(1)}.html`;
+        assert.ok(fs.existsSync(targetFile), `Broken internal link ${href} in ${file}`);
+      }
+
+      // Image & WebP source existence check
+      const assets = [
+        ...html.matchAll(/(?:src|srcset)=["']([^"'#?]+\.(?:png|jpg|jpeg|webp|svg))["']/gi)
+      ].map((m) => m[1]);
+      for (const asset of assets) {
+        assert.ok(fs.existsSync(asset), `Missing image asset ${asset} in ${file}`);
+      }
+    }
   });
 });

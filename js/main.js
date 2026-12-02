@@ -70,19 +70,65 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   }
 
-  // 2. Highlight Active Navigation Links based on URL
-  const currentPath = window.location.pathname.toLowerCase();
+  // 2. Desktop Navigation Dropdowns & Mobile Submenus
+  const dropdownGroups = document.querySelectorAll("[data-nav-dropdown]");
+  dropdownGroups.forEach((group) => {
+    const trigger = group.querySelector("[data-nav-trigger]");
+    const panel = group.querySelector("[data-nav-panel]");
+    if (!trigger || !panel) return;
+
+    function closePanel() {
+      panel.classList.add("hidden");
+      trigger.setAttribute("aria-expanded", "false");
+    }
+
+    function openPanel() {
+      dropdownGroups.forEach((other) => {
+        if (other !== group) {
+          const p = other.querySelector("[data-nav-panel]");
+          const t = other.querySelector("[data-nav-trigger]");
+          if (p) p.classList.add("hidden");
+          if (t) t.setAttribute("aria-expanded", "false");
+        }
+      });
+      panel.classList.remove("hidden");
+      trigger.setAttribute("aria-expanded", "true");
+    }
+
+    trigger.addEventListener("click", function (e) {
+      e.stopPropagation();
+      if (panel.classList.contains("hidden")) {
+        openPanel();
+      } else {
+        closePanel();
+      }
+    });
+
+    group.addEventListener("mouseenter", openPanel);
+    group.addEventListener("mouseleave", closePanel);
+
+    document.addEventListener("click", function (e) {
+      if (!group.contains(e.target)) closePanel();
+    });
+
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape") closePanel();
+    });
+  });
+
+  // 3. Highlight Active Navigation Links based on URL
+  const currentPath = window.location.pathname.toLowerCase().replace(/\.html$/, "") || "/";
   const navLinks = document.querySelectorAll("nav a[data-nav-href], #mobile-menu a[data-nav-href]");
 
   navLinks.forEach((link) => {
-    const target = link.getAttribute("data-nav-href") || "";
+    const target = (link.getAttribute("data-nav-href") || "").toLowerCase();
     const isHome =
       (target === "/" || target === "index.html") &&
-      (currentPath === "/" || currentPath.endsWith("/index.html") || currentPath.endsWith("/ma-garment/") || currentPath === "");
+      (currentPath === "/" || currentPath === "/index" || currentPath.endsWith("/ma-garment/"));
     const isOther =
       target !== "/" &&
       target !== "index.html" &&
-      (currentPath.includes(target) || currentPath.endsWith(target));
+      (currentPath === target || currentPath.endsWith(target));
 
     if (isHome || isOther) {
       link.classList.remove("text-slate-600");
@@ -90,7 +136,7 @@ document.addEventListener("DOMContentLoaded", function () {
     }
   });
 
-  // 3. Floating WhatsApp Button Tooltip Close
+  // 4. Floating WhatsApp Button Tooltip Close
   const waTooltipClose = document.getElementById("wa-tooltip-close");
   const waTooltip = document.getElementById("wa-tooltip");
   if (waTooltipClose && waTooltip) {
@@ -100,7 +146,7 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   }
 
-  // 4. Desktop Catalogue Image Idle Preloader
+  // 5. Desktop Catalogue Image Idle Preloader (WebP)
   if (window.innerWidth >= 768 && window.PRODUCTS_DATA) {
     const isSaveData = navigator?.connection?.saveData;
     if (!isSaveData) {
@@ -108,7 +154,7 @@ document.addEventListener("DOMContentLoaded", function () {
         window.PRODUCTS_DATA.forEach((prod) => {
           if (prod.image) {
             const img = new Image();
-            img.src = prod.image;
+            img.src = prod.image.replace(/\.(png|jpe?g)$/i, ".webp");
           }
         });
       };

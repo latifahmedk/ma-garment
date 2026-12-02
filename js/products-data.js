@@ -8,8 +8,8 @@ window.SITE_CONFIG = {
   legalName: "MA Garments Manufacturing Co.",
   tagline: "Track Pants Manufacturer & Wholesale Supplier in Mumbai",
   description:
-    "Direct track pants manufacturing factory located in Sion, Mumbai. Supplying premium 4-way Lycra, cotton terry, dry-fit sports, and cargo joggers to wholesalers and retail clothes shop owners across India at authentic factory rates (Minimum order: 100 pieces).",
-  url: "https://magarments.in",
+    "Direct track pants manufacturing factory located in Sion, Mumbai. Supplying 4-Way Stretch Lycra, Dyson dotted, Code Common ribbed poly-Lycra, and NS parachute cargo joggers to wholesalers and retail clothes shop owners across India (Minimum standard pack: 100 pieces).",
+  url: "https://www.magarments.in",
   logo: "images/logo.png",
   ogImage: "images/logo.png",
   factory: {
@@ -19,7 +19,7 @@ window.SITE_CONFIG = {
     wholesalersServed: "10 – 15 Active Wholesale Partners",
     minimumOrderQuantity: "100 Pieces (Wholesalers & Clothes Shop Owners Welcome)",
     facilityType: "In-House Cutting, Stitching, Quality Check & Packaging Unit",
-    establishedYear: "2018",
+    establishedYear: "1986",
   },
   contact: {
     phoneDisplay: "+91 93261 74220",
@@ -150,7 +150,7 @@ window.PRODUCTS_DATA = [
       "Water-repellent & sweat-wicking NS fabric",
       "Full 360-degree 4-way elasticity that holds shape after wash",
       "Dual deep zipper pockets capable of holding large smartphones securely",
-      "Factory-standard ratio: 1 M : 2 L : 1 XL (or custom buyer ratio)",
+      "Standard assorted sizes: M, L, XL, XXL (custom ratio available on bulk enquiry)",
     ],
   },
   {
@@ -203,14 +203,14 @@ window.PRODUCTS_DATA = [
     packaging:
       "Individual transparent polybag, 12 pcs inner bundle, 120 pcs master corrugated carton",
     description:
-      "High-demand tactical military camouflage track pants manufactured with premium 220 GSM 4-way stretch NS Lycra. Engineered with authentic military camo print, heavy-gauge elastic waistband with braided drawstring, deep D-type open scoop pockets with MA Garments branding, and reinforced twin-needle hems for superior athletic durability.",
+      "High-demand tactical military camouflage track pants manufactured with premium 220 GSM 4-way stretch NS Lycra. Engineered with authentic military camo print, heavy-gauge elastic waistband with braided drawstring, deep D-type open scoop pockets, and reinforced twin-needle hems for superior athletic durability.",
     specifications: {
       fabricComposition:
         "88% Micro Polyester, 12% Spandex / 4-Way Stretch Camo Lycra",
       waistband:
         "45mm heavy-gauge knit elastic with internal flat braided drawstring & reinforced eyelets",
       pockets:
-        "Dual side open D-type scoop pockets with precision MA Garments logo print",
+        "Dual side open D-type scoop pockets with clean stitched pocket trim",
       stitching:
         "4-thread overlock interlock with double-needle flatlock hems",
       ankleFinish:
@@ -219,8 +219,8 @@ window.PRODUCTS_DATA = [
     highlights: [
       "Authentic military camouflage print in 3 high-moving colorways",
       "Full 360-degree 4-way elasticity that holds shape after wash",
-      "Deep D-type open scoop pockets with precision MA Garments crest",
-      "Factory-standard ratio: 1 M : 2 L : 1 XL (or custom buyer ratio)",
+      "Deep D-type open scoop pockets with durable seam reinforcement",
+      "Standard assorted sizes: M, L, XL, XXL (custom ratio available on bulk enquiry)",
     ],
   },
   {
@@ -323,7 +323,7 @@ window.PRODUCTS_DATA = [
       "Distinctive Dyson micro-dotted textured fabric visible at all angles",
       "Full 360-degree 4-way elasticity that holds shape after wash",
       "Dual D-type scoop pockets with secondary zipper pocket & authentic badge",
-      "Factory-standard ratio: 1 M : 2 L : 1 XL (or custom buyer ratio)",
+      "Standard assorted sizes: M, L, XL, XXL (custom ratio available on bulk enquiry)",
     ],
   },
   {
@@ -429,7 +429,7 @@ window.PRODUCTS_DATA = [
       "Technical NS micro-stretch parachute fabric offering crisp texture and lightweight mobility",
       "Ruched gathered waistband with white contrast drawcord and cuffed jogger hems",
       "Dual slash welt pockets + dual mid-thigh cargo flap pockets on both sides with signature SPORTS 26 badge",
-      "Factory-standard ratio: 1 M : 2 L : 1 XL (or custom buyer ratio)",
+      "Standard assorted sizes: M, L, XL, XXL (custom ratio available on bulk enquiry)",
     ],
   },
   {
@@ -531,8 +531,8 @@ window.PRODUCTS_DATA = [
     highlights: [
       "Distinctive horizontal micro-ribbed striated melange weave offering rich athletic texture",
       "Dual curved D-type scoop pockets with secondary horizontal coin zipper pocket & red XL side seam tab",
-      "Signature crowned circular crest embroidery on thigh with authentic detailing",
-      "Factory-standard ratio: 1 M : 2 L : 1 XL (or custom buyer ratio)",
+      "Clean thigh seam detailing with double-needle reinforced construction",
+      "Standard assorted sizes: M, L, XL, XXL (custom ratio available on bulk enquiry)",
     ],
   },
 ];
