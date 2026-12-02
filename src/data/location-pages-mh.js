@@ -203,7 +203,7 @@ module.exports = [
     city: 'Pune',
     isHomeBase: false,
     breadcrumbName: 'Garment Manufacturer in Pune',
-    title: 'Garment Manufacturer Serving Pune | Wholesale Track Pants & Shorts – MA Garments',
+    title: 'Garment Manufacturer in Pune | Wholesale Track Pants – MA Garments',
     description:
       'MA Garments manufactures track pants, sports pants & accepts bulk sports shorts orders in Sion, Mumbai for wholesale buyers and retailers across Pune (M, L, XL, XXL).',
     badge: 'Manufactured in Mumbai • Serving Pune Wholesale Buyers',

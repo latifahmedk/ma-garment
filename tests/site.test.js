@@ -303,8 +303,8 @@ describe('5. Pan-India SEO Expansion Integrity (Titles, Canonicals, Schemas, Lin
       const content = fs.readFileSync(f, 'utf8');
       assert.doesNotMatch(
         content,
-        /\b(dtf|screen printing|heat-transfer|embroidery|logo branding|custom-logo-garments|custom branding)\b/i,
-        `Unsupported printing/branding claim found in ${f}`
+        /\b(dtf|screen printing|heat-transfer|embroidery|logo branding|custom-logo-garments|custom branding|gym-branded|cotton terry|dry-fit)\b/i,
+        `Unsupported printing/branding/fabric claim found in ${f}`
       );
     }
   });
@@ -329,9 +329,14 @@ describe('5. Pan-India SEO Expansion Integrity (Titles, Canonicals, Schemas, Lin
       assert.ok(!descriptions.has(desc), `Duplicate description in ${file}`);
       descriptions.add(desc);
 
-      // Single H1
+      // Single H1 & clean heading hierarchy inside <main>
       const h1s = [...html.matchAll(/<h1[^>]*>([\s\S]*?)<\/h1>/gi)];
       assert.strictEqual(h1s.length, 1, `${file} must have exactly 1 <h1>, found ${h1s.length}`);
+      const mainMatch = html.match(/<main[^>]*>([\s\S]*?)<\/main>/i);
+      const headings = [...(mainMatch ? mainMatch[1] : html).matchAll(/<h([1-6])[^>]*>/gi)].map((m) => Number(m[1]));
+      for (let i = 1; i < headings.length; i++) {
+        assert.ok(headings[i] - headings[i - 1] <= 1, `Heading level skip h${headings[i - 1]} -> h${headings[i]} in ${file}`);
+      }
 
       // Canonical matches og:url
       const canMatch = html.match(/<link\s+rel=["']canonical["']\s+href=["']([^"']+)["']/i);

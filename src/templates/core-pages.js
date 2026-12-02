@@ -369,7 +369,7 @@ ${renderCTASection({
   return wrapPage({
     title: 'Track Pants Manufacturer in Mumbai | MA Garments',
     description:
-      'MA Garments manufactures sports track pants, sports pants, and handles bulk sports shorts enquiries in Sion, Mumbai, supplying wholesalers, retailers and bulk buyers across India.',
+      'MA Garments manufactures track pants, sports pants & bulk sports shorts on enquiry in Sion, Mumbai for wholesale buyers across India (M–XXL).',
     canonicalPath: '/',
     activeNav: '/',
     breadcrumbs: [{ name: 'Home', url: '/' }],
@@ -429,6 +429,7 @@ function buildProductsPage(products, categories) {
           </div>
         </div>
 
+        <h2 class="sr-only">Filter &amp; Product Catalogue</h2>
         <div class="bg-white rounded-xl border border-slate-200 p-4 shadow-2xs space-y-4">
           <div class="flex flex-col md:flex-row items-center justify-between gap-4">
             <div class="flex items-center gap-2 flex-wrap w-full md:w-auto">
@@ -670,6 +671,7 @@ function buildContactPage() {
           </p>
         </div>
 
+        <h2 class="sr-only">Direct Factory Contact Options</h2>
         <div class="contact-cards-grid grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
           <a href="tel:${BUSINESS.phoneCall}" class="contact-card p-3 sm:p-5 rounded-xl bg-white border border-slate-200 hover:border-blue-400 hover:shadow-sm transition-all flex flex-col justify-between group">
             <div>

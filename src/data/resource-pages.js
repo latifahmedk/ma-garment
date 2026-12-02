@@ -106,9 +106,9 @@ module.exports = [
     slug: '/how-to-choose-fabric-for-sports-pants',
     fileName: 'how-to-choose-fabric-for-sports-pants.html',
     breadcrumbName: 'How to Choose Fabric for Sports Pants',
-    title: 'How to Choose Fabric for Sports Pants & Men\'s Track Pants | MA Garments',
+    title: 'How to Choose Fabric for Sports & Track Pants | MA Garments',
     description:
-      'Buyer\'s guide to selecting stretch Lycra knits vs NS nylon parachute weaves, 200 GSM vs 220 GSM fabric weights, breathability, and recovery for sports & track pants.',
+      'Buyer\'s guide to stretch Lycra knits vs NS parachute weaves, 200 vs 220 GSM weights, breathability & fit for sports and track pants.',
     badge: 'Textile & Fabric Guide',
     h1: 'How to Choose Fabric for Sports Pants & Track Pants',
     intro:
@@ -199,7 +199,7 @@ module.exports = [
     slug: '/track-pants-fabric-comparison',
     fileName: 'track-pants-fabric-comparison.html',
     breadcrumbName: 'Track Pants Fabric Comparison',
-    title: 'Track Pants Fabric Comparison: 4-Way vs Dyson vs NS vs Code Common | MA Garments',
+    title: 'Track Pants Fabric Comparison: 4-Way, Dyson, NS & Code | MA Garments',
     description:
       'Side-by-side specification comparison of 4-Way Lycra, Military Camo, Dyson Dotted, NS Parachute & Code Common track pants made in Sion, Mumbai (M–XXL).',
     badge: 'Live Specification Matrix',

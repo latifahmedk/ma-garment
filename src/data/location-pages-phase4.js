@@ -5,9 +5,9 @@ module.exports = [
     city: 'Delhi NCR (Delhi, Noida & Gurugram)',
     isHomeBase: false,
     breadcrumbName: 'Garment Manufacturer Serving Delhi NCR',
-    title: 'Garment Manufacturer Serving Delhi NCR (Delhi, Noida, Gurugram) – MA Garments',
+    title: 'Garment Manufacturer Serving Delhi NCR | MA Garments',
     description:
-      'Direct Sion, Mumbai manufacturer supplying bulk men\'s track pants, sports pants, joggers & enquiry-based sports shorts (M–XXL) to wholesalers in Delhi, Noida & Gurugram.',
+      'Direct Sion, Mumbai manufacturer supplying bulk track pants, sports pants & joggers (M–XXL) to wholesalers in Delhi, Noida & Gurugram.',
     badge: 'Manufactured in Mumbai • Serving Delhi, Noida & Gurugram',
     h1: 'Garment Manufacturer Serving Delhi NCR – Wholesale Track Pants & Sports Wear',
     intro:
@@ -74,7 +74,7 @@ module.exports = [
     breadcrumbName: 'Garment Manufacturer in Bengaluru',
     title: 'Garment Manufacturer Serving Bengaluru | Bulk Track Pants – MA Garments',
     description:
-      'MA Garments manufactures track pants, sports pants & cargo joggers (M, L, XL, XXL) in Sion, Mumbai for wholesale garment dealers and activewear retailers in Bengaluru.',
+      'MA Garments manufactures track pants, sports pants & joggers in Sion, Mumbai for wholesale dealers and retailers in Bengaluru (M–XXL).',
     badge: 'Manufactured in Mumbai • Serving Bengaluru & Karnataka',
     h1: 'Garment Manufacturer Serving Bengaluru – Track Pants & Athletic Bottom Wear',
     intro:

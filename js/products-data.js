@@ -8,7 +8,7 @@ window.SITE_CONFIG = {
   legalName: "MA Garments Manufacturing Co.",
   tagline: "Track Pants Manufacturer & Wholesale Supplier in Mumbai",
   description:
-    "Direct track pants manufacturing factory located in Sion, Mumbai. Supplying premium 4-way Lycra, cotton terry, dry-fit sports, and cargo joggers to wholesalers and retail clothes shop owners across India at authentic factory rates (Minimum order: 100 pieces).",
+    "Direct track pants manufacturing factory located in Sion, Mumbai. Supplying 4-Way Stretch Lycra, Dyson dotted, Code Common ribbed poly-Lycra, and NS parachute cargo joggers to wholesalers and retail clothes shop owners across India (Minimum standard pack: 100 pieces).",
   url: "https://www.magarments.in",
   logo: "images/logo.png",
   ogImage: "images/logo.png",

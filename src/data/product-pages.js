@@ -6,7 +6,7 @@ module.exports = [
     breadcrumbName: 'Track Pants Manufacturer',
     title: 'Track Pants Manufacturer in India | Wholesale & Custom – MA Garments',
     description:
-      'MA Garments is a track pants manufacturer in Sion, Mumbai producing 4-Way Lycra, Military Camo, Dyson Dotted Lycra, NS Cargo & Code Common track pants in M, L, XL, XXL.',
+      'MA Garments in Sion, Mumbai manufactures 4-Way Lycra, Military Camo, Dyson, NS Cargo & Code Common track pants in M, L, XL, XXL.',
     badge: 'Flagship Manufacturing Line • Sion, Mumbai',
     h1: 'Track Pants Manufacturer in India – Direct Factory Supply From Mumbai',
     intro:
@@ -145,7 +145,7 @@ module.exports = [
     fileName: 'sports-shorts-manufacturer.html',
     activeNav: '/products',
     breadcrumbName: 'Sports Shorts Manufacturer',
-    title: "Sports Shorts Manufacturer in Mumbai | Men's Wholesale & Custom – MA Garments",
+    title: "Sports Shorts Manufacturer in Mumbai | Bulk & Custom – MA Garments",
     description:
       "Enquire directly with MA Garments in Sion, Mumbai for wholesale and custom men's sports shorts manufacturing in sizes M, L, XL, XXL across India.",
     badge: 'Bulk & Custom Enquiry Line • Sion, Mumbai',
@@ -439,7 +439,7 @@ module.exports = [
       {
         heading: 'Supplying Fitness Chains, Gym Apparel Shops & Sports Brands',
         body: [
-          'Stock your fitness wear racks with six versatile gym colourways including Charcoal Grey, Royal Blue, Dark Teal, Olive Green, Teal Blue, and Light Grey, or enquire for custom gym-branded production batches.'
+          'Stock your fitness wear racks with six versatile gym colourways including Charcoal Grey, Royal Blue, Dark Teal, Olive Green, Teal Blue, and Light Grey, or enquire for custom fabric, colour, and M–XXL size-ratio bulk batches.'
         ]
       }
     ],
@@ -462,7 +462,7 @@ module.exports = [
     fileName: 'joggers-manufacturer.html',
     activeNav: '/products',
     breadcrumbName: 'Joggers Manufacturer',
-    title: "Joggers Manufacturer in India | NS Cargo & Cuffed Men's Joggers – MA Garments",
+    title: "Joggers Manufacturer in Mumbai | NS Cargo & Cuffed Joggers – MA Garments",
     description:
       "Direct joggers manufacturer in Mumbai producing 200 GSM NS Micro-Stretch cargo joggers and cuffed 4-way athletic joggers in sizes M, L, XL, XXL for wholesale.",
     badge: 'Cuffed & Cargo Joggers • Sion, Mumbai',
