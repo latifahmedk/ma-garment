@@ -93,6 +93,7 @@ describe('2. Product Data & Wholesale Catalogue Tests', () => {
     assert.strictEqual(siteConfig.contact.phoneCall, '+919326174220');
     assert.strictEqual(siteConfig.contact.whatsappNumber, '919326174220');
     assert.strictEqual(siteConfig.contact.email, 'magarments968@gmail.com');
+    assert.strictEqual(siteConfig.factory.establishedYear, '1986');
   });
 
   it('All 5 wholesale track pant products are present', () => {
@@ -355,7 +356,11 @@ describe('5. Pan-India SEO Expansion Integrity (Titles, Canonicals, Schemas, Lin
       const ldScripts = [...html.matchAll(/<script\s+type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi)];
       assert.ok(ldScripts.length >= 2, `${file} should include Organization + WebSite schemas`);
       for (const s of ldScripts) {
-        assert.doesNotThrow(() => JSON.parse(s[1]), `Invalid JSON-LD in ${file}`);
+        const parsed = JSON.parse(s[1]);
+        assert.ok(parsed, `Invalid JSON-LD in ${file}`);
+        if (Array.isArray(parsed['@type']) && parsed['@type'].includes('Manufacturer')) {
+          assert.strictEqual(parsed.foundingDate, '1986', `${file} Manufacturer schema foundingDate must be 1986`);
+        }
       }
 
       // Duplicate DOM ID check

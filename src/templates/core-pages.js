@@ -45,7 +45,7 @@ function buildHomePage(products) {
                 <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-blue-500 opacity-75"></span>
                 <span class="relative inline-flex rounded-full h-2 w-2 bg-blue-600"></span>
               </span>
-              <span>Sion, Mumbai Garment Factory • Sizes M, L, XL, XXL • Pan-India Wholesale Supply</span>
+              <span>Est. 1986 • Sion, Mumbai Garment Factory • Sizes M, L, XL, XXL • Pan-India Wholesale</span>
             </div>
 
             <h1 class="hero-title text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 tracking-tight leading-[1.15]">
@@ -53,7 +53,7 @@ function buildHomePage(products) {
             </h1>
 
             <p class="text-slate-600 text-base sm:text-lg leading-relaxed max-w-2xl">
-              MA Garments operates a dedicated B2B garment manufacturing unit in <strong>Sion, Mumbai</strong>, supplying wholesalers, clothing retailers, distributors, and sportswear brands across Maharashtra, Gujarat, and India with consistent fitting across <strong>M, L, XL, and XXL</strong>.
+              Established in 1986, MA Garments operates a dedicated B2B garment manufacturing unit in <strong>Sion, Mumbai</strong>, supplying wholesalers, clothing retailers, distributors, and sportswear brands across Maharashtra, Gujarat, and India with consistent fitting across <strong>M, L, XL, and XXL</strong>.
             </p>
 
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
@@ -509,13 +509,13 @@ function buildAboutPage() {
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
         <div class="max-w-3xl space-y-4">
           <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-50 border border-blue-200 text-blue-800 text-xs font-semibold">
-            <span>Factory Profile &amp; Operational Background • Sion, Mumbai</span>
+            <span>Factory Profile &amp; Operational Background • Est. 1986 • Sion, Mumbai</span>
           </div>
           <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 tracking-tight leading-tight">
             A Focused Track Pants Manufacturing Factory in Sion, Mumbai
           </h1>
           <p class="text-slate-600 text-base sm:text-lg leading-relaxed">
-            MA Garments supplies wholesale garment dealers, clothing retailers, distributors, and sportswear brands across India directly from our Sion, Mumbai production unit — manufacturing men's track pants, sports pants, joggers, and handling custom bulk sports shorts orders in sizes M, L, XL, and XXL.
+            Established in 1986, MA Garments supplies wholesale garment dealers, clothing retailers, distributors, and sportswear brands across India directly from our Sion, Mumbai production unit — manufacturing men's track pants, sports pants, joggers, and handling custom bulk sports shorts orders in sizes M, L, XL, and XXL.
           </p>
         </div>
 

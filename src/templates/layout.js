@@ -49,6 +49,7 @@ function getBaseOrgSchema(description) {
       description ||
       'Direct track pants, sports pants, and sports shorts manufacturing factory in Sion, Mumbai supplying wholesalers, retailers, and bulk buyers across India.',
     url: DOMAIN,
+    foundingDate: BUSINESS.establishedYear,
     telephone: BUSINESS.phoneCall,
     email: BUSINESS.email,
     priceRange: '₹₹',
@@ -443,7 +444,7 @@ function renderFooter() {
           </div>
 
           <p class="text-slate-400 text-xs sm:text-sm leading-relaxed max-w-sm">
-            Garment manufacturing unit in Sion, Mumbai specialising in men's track pants, sports pants, joggers, and bulk sports shorts enquiries for wholesalers, retailers, and sportswear brands across India.
+            Established in 1986 in Sion, Mumbai — garment manufacturing unit specialising in men's track pants, sports pants, joggers, and bulk sports shorts enquiries for wholesalers, retailers, and sportswear brands across India.
           </p>
 
           <div class="pt-2">

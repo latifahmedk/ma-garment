@@ -251,10 +251,10 @@ module.exports = [
     title: 'Garment Factory in Sion, Mumbai | Facility & Capacity – MA Garments',
     description:
       'Tour MA Garments Sion, Mumbai factory: 15–20 skilled tailors, 200–300 pcs/day output, in-house cutting table & QC desk. Book a wholesale buyer visit.',
-    badge: 'Single Verified Workshop • Sion, Mumbai',
+    badge: 'Single Verified Workshop • Est. 1986 • Sion, Mumbai',
     h1: 'Our Garment Factory in Sion, Mumbai – Facility, Team & Logistics',
     intro:
-      'All MA Garments production takes place at a single transparent workshop address in Sion, Mumbai: Laxmi Buag. Kelabakhar, Near Sion station, Sion, Mumbai, Maharashtra 400017.',
+      'Established in 1986, all MA Garments production takes place at a single transparent workshop address in Sion, Mumbai: Laxmi Buag. Kelabakhar, Near Sion station, Sion, Mumbai, Maharashtra 400017.',
     heroImage: 'images/factory/hero-workshop.jpg',
     heroAlt: 'MA Garments Manufacturing Workshop Floor in Sion Mumbai',
     heroWidth: 1376,

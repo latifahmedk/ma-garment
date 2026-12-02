@@ -46,6 +46,7 @@ const BUSINESS = {
   moqNote: '100 Pieces (existing standard wholesale pack term; custom specifications confirmed on enquiry)',
   capacityDaily: '200–300 Pieces / Day',
   workforce: '15–20 Skilled Tailors & Craftsmen',
+  establishedYear: '1986',
   ogImage: `${DOMAIN}/images/og-image.jpg`,
   ogImageWidth: '1376',
   ogImageHeight: '768',

@@ -19,7 +19,7 @@ window.SITE_CONFIG = {
     wholesalersServed: "10 – 15 Active Wholesale Partners",
     minimumOrderQuantity: "100 Pieces (Wholesalers & Clothes Shop Owners Welcome)",
     facilityType: "In-House Cutting, Stitching, Quality Check & Packaging Unit",
-    establishedYear: "2018",
+    establishedYear: "1986",
   },
   contact: {
     phoneDisplay: "+91 93261 74220",
